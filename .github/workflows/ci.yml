@@ -1,0 +1,82 @@
+name: CI - dbt FitPro
+
+# A cada push no main ou PR para o main: sobe um Postgres vazio, cria a raw, carrega os CSVs
+# e roda todos os modelos e testes do dbt. Prova automática de que o projeto roda do zero.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  dbt-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: fitpro
+          POSTGRES_PASSWORD: fitpro_ci
+          POSTGRES_DB: fitpro_dw
+        ports: ["5433:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s
+          --health-timeout 5s --health-retries 5
+
+    # Credenciais de um banco descartável: podem ficar no YAML.
+    env:
+      DBT_USER: fitpro
+      DBT_PASSWORD: fitpro_ci
+      PGPASSWORD: fitpro_ci
+      PGHOST: localhost
+      PGPORT: "5433"
+      PGUSER: fitpro
+      PGDATABASE: fitpro_dw
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Instalar dependencias (Python 3.12 + dbt do uv.lock)
+        working-directory: 01.local_setup
+        run: uv sync --locked
+
+      - name: Criar e carregar a raw
+        run: |
+          psql -v ON_ERROR_STOP=1 -f sql/raw_ddl.sql
+          for tabela in dim_unidade dim_plano dim_aluno dim_calendario fato_checkins fato_pagamentos; do
+            psql -v ON_ERROR_STOP=1 \
+              -c "TRUNCATE raw.${tabela};" \
+              -c "\copy raw.${tabela} FROM 'data/${tabela}.csv' WITH (FORMAT csv, HEADER true)"
+            echo "raw.${tabela}: $(psql -tAc "select count(*) from raw.${tabela}") linhas"
+          done
+
+      - name: dbt
+        working-directory: 02.data_warehouse/fitpro_dw
+        run: |
+          DBT=../../01.local_setup/.venv/bin/dbt
+          $DBT deps
+          $DBT debug
+          $DBT build
+
+      - name: Publicar documentacao do dbt
+        if: always()
+        working-directory: 02.data_warehouse/fitpro_dw
+        run: ../../01.local_setup/.venv/bin/dbt docs generate || true
+
+      - name: Artifact dbt-target
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dbt-target
+          path: 02.data_warehouse/fitpro_dw/target
+          if-no-files-found: warn
