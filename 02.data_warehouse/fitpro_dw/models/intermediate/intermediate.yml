@@ -49,3 +49,110 @@ models:
           - accepted_values:
               arguments:
                 values: ['registrada', "imputada (mediana {{ var('duracao_padrao_min') }} min)"]
+
+  - name: int_alunos_contrato
+    description: >
+      1 linha por aluno: aluno + plano atual + unidade de origem + flags de contrato.
+      Premissa: o id_plano da dim_aluno vale para todo o período (sem troca de plano).
+    data_tests:
+      - dbt_utils.equal_rowcount:
+          arguments:
+            compare_model: ref('stg_aluno')
+    columns:
+      - name: id_aluno
+        description: Chave do aluno
+        data_tests: [unique, not_null]
+      - name: nome_plano
+        description: Nome do plano atual
+      - name: nome_unidade_origem
+        description: Nome da unidade onde o aluno se matriculou
+      - name: fl_ativo_data_referencia
+        description: Ativo na var data_referencia (macro aluno_ativo_em)
+      - name: fl_cancelou_2025
+        description: data_cancelamento dentro de 2025
+
+  - name: int_meses_2025
+    description: 1 linha por mês de 2025 (spine derivado da dim_calendario).
+    data_tests:
+      - dbt_expectations.expect_table_row_count_to_equal:
+          arguments:
+            value: 12
+    columns:
+      - name: competencia
+        description: AAAA-MM
+        data_tests: [unique, not_null]
+      - name: inicio_mes
+        description: Primeiro dia do mês
+      - name: fim_mes
+        description: Último dia do mês
+      - name: dias_no_mes
+        description: Quantidade de dias do mês
+
+  - name: int_alunos_mes
+    description: >
+      1 linha por aluno × mês de 2025 em que o aluno teve contrato em algum dia. Base de R5 e R6.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [competencia, id_aluno]
+    columns:
+      - name: fl_ativo_inicio_mes
+        description: Ativo no dia 1 do mês (macro aluno_ativo_em)
+        data_tests: [not_null]
+      - name: fl_cancelou_no_mes
+        description: data_cancelamento dentro do mês
+        data_tests: [not_null]
+      - name: qtd_checkins
+        description: Check-ins do aluno no mês
+
+  - name: int_pagamentos_validados
+    description: >
+      1 linha por pagamento com a unidade de origem do aluno e flags de emissão (sem Estornado),
+      recebimento (Pago + Pago em atraso), em aberto e incoerência da validação 7.
+    data_tests:
+      - dbt_utils.equal_rowcount:
+          arguments:
+            compare_model: ref('stg_pagamentos')
+    columns:
+      - name: id_pagamento
+        description: Chave do pagamento
+        data_tests: [unique, not_null]
+      - name: id_unidade_origem
+        description: Unidade de origem do aluno (unidade da receita)
+        data_tests: [not_null]
+      - name: fl_emitida
+        description: status_pagamento diferente de Estornado
+      - name: fl_recebida
+        description: status_pagamento Pago ou Pago em atraso
+      - name: fl_em_aberto
+        description: status_pagamento Em aberto
+      - name: fl_incoerente_v7
+        description: Pago sem data_pagamento ou Em aberto com data_pagamento (validação 7)
+
+  - name: int_checkins_por_hora
+    description: >
+      1 linha por check-in × hora do relógio em que o aluno esteve dentro (base do R7).
+      minutos_na_hora = minutos de presença naquela hora; minutos_na_hora ÷ 60 = fração de aluno.
+      A parte depois da meia-noite cai no dia seguinte; horas de 2026 são descartadas.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [id_checkin, data, hora]
+    columns:
+      - name: data
+        description: Data da hora ocupada (pode ser o dia seguinte ao check-in)
+      - name: hora
+        description: Hora do relógio (0 a 23)
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 23
+      - name: minutos_na_hora
+        description: Minutos de presença dentro da hora (0 a 60)
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 60
+                inclusive: true

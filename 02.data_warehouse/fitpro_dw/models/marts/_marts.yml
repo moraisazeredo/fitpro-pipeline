@@ -1,0 +1,203 @@
+version: 2
+
+# Camada de consumo (R3 a R9). Descrições copiam a regra do slide; aparecem no dbt docs.
+# Contratos conferem os tipos do "Schema de saída" do slide.
+
+models:
+  - name: cons_receita_mensal
+    description: >
+      R3 + R4. Receita e inadimplência mensal por unidade. Grão: competência × unidade (144 linhas).
+      Unidade = id_unidade_origem do aluno. Receita pela competência (mês de referência da mensalidade).
+    config:
+      contract:
+        enforced: true
+    data_tests:
+      - dbt_expectations.expect_table_row_count_to_equal:
+          arguments:
+            value: 144
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [competencia, id_unidade]
+    columns:
+      - name: competencia
+        data_type: text
+        description: Mês de referência (AAAA-MM)
+        data_tests: [not_null]
+      - name: id_unidade
+        data_type: integer
+        description: id_unidade_origem do aluno
+        data_tests: [not_null]
+      - name: nome_unidade
+        data_type: text
+        description: Nome da unidade
+      - name: qtd_mensalidades
+        data_type: integer
+        description: Mensalidades emitidas no mês, sem Estornado
+      - name: qtd_em_aberto
+        data_type: integer
+        description: Mensalidades com status Em aberto (numerador da inadimplência)
+      - name: receita_recebida
+        data_type: numeric(12,2)
+        description: Soma do valor com status Pago + Pago em atraso (inclui multa e juros)
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+      - name: valor_em_aberto
+        data_type: numeric(12,2)
+        description: Soma do valor com status Em aberto
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+      - name: pct_inadimplencia
+        data_type: numeric(5,2)
+        description: Em aberto ÷ emitidas × 100 (% de mensalidades, não de valor)
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 100
+
+  - name: cons_retencao_mensal
+    description: >
+      R5 + R6. Frequência e churn mensal por plano. Grão: competência × plano (60 linhas).
+      Plano = plano atual do aluno (premissa: sem troca de plano).
+    config:
+      contract:
+        enforced: true
+    data_tests:
+      - dbt_expectations.expect_table_row_count_to_equal:
+          arguments:
+            value: 60
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [competencia, id_plano]
+    columns:
+      - name: competencia
+        data_type: text
+        description: Mês de referência (AAAA-MM)
+        data_tests: [not_null]
+      - name: id_plano
+        data_type: integer
+        description: Chave do plano
+        data_tests: [not_null]
+      - name: nome_plano
+        data_type: text
+        description: Nome do plano
+      - name: ativos_inicio_mes
+        data_type: integer
+        description: Alunos com contrato ativo no dia 1 do mês (matrícula <= dia 1 e cancelamento nulo ou >= dia 1)
+      - name: cancelamentos
+        data_type: integer
+        description: Alunos com data_cancelamento no mês
+      - name: churn_pct
+        data_type: numeric(5,2)
+        description: cancelamentos ÷ ativos_inicio_mes × 100
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 100
+      - name: ativos_no_mes
+        data_type: integer
+        description: Alunos com contrato ativo em algum dia do mês (denominador da frequência)
+      - name: qtd_checkins
+        data_type: integer
+        description: Check-ins do mês dos alunos do plano
+      - name: freq_media_aluno
+        data_type: numeric(6,2)
+        description: check-ins ÷ ativos no mês (ativos em algum dia do mês)
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+
+  - name: cons_ocupacao
+    description: >
+      R7. Ocupação média por unidade, dia da semana e hora versus a capacidade.
+      Grão: unidade × dia da semana × hora (2.016 linhas; horas sem movimento aparecem com 0).
+    config:
+      contract:
+        enforced: true
+    data_tests:
+      - dbt_expectations.expect_table_row_count_to_equal:
+          arguments:
+            value: 2016
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [id_unidade, dia_semana, hora]
+    columns:
+      - name: id_unidade
+        data_type: integer
+        description: Chave da unidade
+        data_tests: [not_null]
+      - name: dia_semana
+        data_type: text
+        description: Segunda ... Domingo (dim_calendario)
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Segunda', 'Terca', 'Quarta', 'Quinta', 'Sexta', 'Sabado', 'Domingo']
+      - name: dia_semana_num
+        data_type: integer
+        description: 1 = Segunda ... 7 = Domingo (ordenação do mapa de calor)
+      - name: hora
+        data_type: integer
+        description: Hora do relógio, 0 a 23
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 23
+      - name: media_simultaneos
+        data_type: numeric(8,1)
+        description: >
+          Alunos dentro na hora, média dos dias. Minutos de presença na hora ÷ 60, somados e divididos
+          pelo número de vezes que o dia da semana ocorreu em 2025 (inclui dias sem movimento e feriados)
+      - name: capacidade
+        data_type: integer
+        description: capacidade_simultanea da unidade
+      - name: pct_ocupacao
+        data_type: numeric(5,1)
+        description: media_simultaneos ÷ capacidade × 100
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 100
+              config:
+                severity: warn
+
+  - name: cons_alunos_risco
+    description: >
+      R8. Alunos ativos em 2025-12-31 (var data_referencia) sem check-in nos últimos 21 dias.
+      Grão: 1 linha por aluno em risco. Inclui quem nunca treinou (ultimo_checkin nulo).
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: id_aluno
+        data_type: integer
+        description: Chave do aluno, ativo em 2025-12-31
+        data_tests: [unique, not_null]
+      - name: nome_aluno
+        data_type: text
+        description: Nome do aluno
+      - name: nome_plano
+        data_type: text
+        description: Plano atual do aluno
+      - name: nome_unidade
+        data_type: text
+        description: Unidade de origem (pode ser nula)
+      - name: ultimo_checkin
+        data_type: date
+        description: Data do check-in mais recente até 2025-12-31 (nula se nunca treinou)
+      - name: dias_sem_treino
+        data_type: integer
+        description: 2025-12-31 - ultimo_checkin, maior que 21 (nulo se nunca treinou)
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 21
+                inclusive: false
