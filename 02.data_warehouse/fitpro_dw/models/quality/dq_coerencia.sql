@@ -31,7 +31,7 @@ regras as (
         'stg_checkins'::text as tabela,
         count(*) filter (where hora_saida is null) as qtd_violacoes,
         count(*) as qtd_base,
-        'mantido na staging; regra da ocupacao: DECISAO PENDENTE (Etapa 8.4)'::text as acao_tomada
+        'mantido e sinalizado (int_checkins.fl_sem_saida); duracao padrao de {{ var("duracao_padrao_min") }} min (mediana dos completos) usada na ocupacao'::text as acao_tomada
     from checkins
 
     union all
@@ -41,7 +41,7 @@ regras as (
         2, 'V2', 'checkin que atravessa a meia-noite', 'stg_checkins',
         count(*) filter (where hora_saida < hora_entrada),
         count(*),
-        'mantido; nao e erro: duracao calculada somando 24h'
+        'mantido; nao e erro: duracao calculada somando 24h (int_checkins.fl_virada_meia_noite)'
     from checkins
 
     union all

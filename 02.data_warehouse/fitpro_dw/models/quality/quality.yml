@@ -83,6 +83,8 @@ models:
         description: Linhas na camada raw
       - name: linhas_staging
         description: Linhas na camada staging
+      - name: linhas_intermediate
+        description: Linhas na camada intermediate (nula quando a tabela não tem modelo intermediate)
       - name: diferenca
         description: linhas_raw - linhas_staging (esperado 0)
       - name: status

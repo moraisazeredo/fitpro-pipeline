@@ -1,0 +1,51 @@
+version: 2
+
+models:
+  - name: int_checkins
+    description: >
+      Check-ins com a regra da validação 2 aplicada. Check-in sem hora_saida recebe duração padrão
+      de 70 min (mediana dos check-ins completos, var duracao_padrao_min). Nenhuma linha é removida.
+    data_tests:
+      - dbt_utils.equal_rowcount:
+          arguments:
+            compare_model: ref('stg_checkins')
+    columns:
+      - name: id_checkin
+        description: Chave do check-in
+        data_tests: [unique, not_null]
+      - name: id_aluno
+        description: Chave do aluno
+      - name: id_unidade
+        description: Chave da unidade
+      - name: data
+        description: Data do check-in
+      - name: hora_entrada
+        description: Hora de entrada
+      - name: hora_saida
+        description: Hora de saída original (nula quando não registrada)
+      - name: modalidade
+        description: Modalidade praticada
+      - name: fl_sem_saida
+        description: true quando a hora_saida não foi registrada (validação 2)
+        data_tests: [not_null]
+      - name: hora_saida_ajustada
+        description: hora_saida original ou, se nula, hora_entrada + duração padrão
+        data_tests: [not_null]
+      - name: fl_virada_meia_noite
+        description: true quando o treino atravessa a meia-noite (saída ajustada < entrada)
+        data_tests: [not_null]
+      - name: duracao_minutos
+        description: Duração do treino em minutos (registrada ou imputada), considerando a virada da meia-noite
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 300
+                inclusive: false
+      - name: origem_duracao
+        description: "'registrada' ou 'imputada (mediana 70 min)'"
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['registrada', "imputada (mediana {{ var('duracao_padrao_min') }} min)"]
