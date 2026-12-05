@@ -1,0 +1,95 @@
+version: 2
+
+# Relatório de qualidade (R2 e validações 2 a 7 do slide).
+# Os testes dizem passou/falhou; estes modelos guardam as QUANTIDADES, inclusive quando são zero.
+
+models:
+  - name: dq_unicidade_chaves
+    description: Validação 4. Unicidade de cada chave primária (1 linha por tabela × chave).
+    columns:
+      - name: tabela
+        description: Modelo de staging avaliado
+        data_tests: [unique, not_null]
+      - name: chave
+        description: Coluna de chave primária
+      - name: qtd_linhas
+        description: Total de linhas da tabela
+      - name: qtd_distintos
+        description: Quantidade de valores distintos da chave
+      - name: qtd_nulos
+        description: Linhas com a chave nula
+      - name: qtd_repetidos
+        description: Linhas excedentes por chave repetida (qtd não nula - qtd distinta). 0 = chave única
+
+  - name: dq_chaves_repetidas
+    description: Validação 4 (detalhe). Lista cada valor de chave que aparece mais de uma vez. Vazio = nenhuma repetição.
+    columns:
+      - name: tabela
+        description: Modelo de staging avaliado
+      - name: chave
+        description: Coluna de chave primária
+      - name: valor_chave
+        description: Valor repetido (convertido para texto)
+      - name: qtd_ocorrencias
+        description: Quantas vezes o valor aparece
+
+  - name: dq_integridade_referencial
+    description: Validação 5. Órfãos por relação (1 linha por relação origem -> destino).
+    columns:
+      - name: relacao
+        description: Relação no formato origem.coluna -> destino.campo
+        data_tests: [unique, not_null]
+      - name: tabela_origem
+        description: Tabela que contém a chave estrangeira
+      - name: coluna
+        description: Coluna de chave estrangeira
+      - name: tabela_destino
+        description: Dimensão referenciada
+      - name: qtd_linhas
+        description: Total de linhas da tabela de origem
+      - name: qtd_nulos
+        description: Linhas com a chave estrangeira nula
+      - name: qtd_orfaos
+        description: Linhas com chave preenchida que não existe no destino. 0 = integridade ok
+
+  - name: dq_coerencia
+    description: Validações 2, 3, 6 e 7. Violações por regra de coerência (1 linha por regra), com a ação tomada.
+    columns:
+      - name: ordem
+        description: Ordem de exibição
+      - name: validacao
+        description: Número da validação no slide (V2, V3, V6, V7)
+      - name: regra
+        description: Descrição da regra
+        data_tests: [unique, not_null]
+      - name: tabela
+        description: Modelo de staging avaliado
+      - name: qtd_violacoes
+        description: Linhas que violam a regra
+      - name: qtd_base
+        description: Total de linhas da tabela avaliada
+      - name: pct
+        description: Percentual de violações sobre a base (0 a 100)
+      - name: acao_tomada
+        description: O que o pipeline faz com as linhas afetadas
+
+  - name: dq_reconciliacao_camadas
+    description: Contagem de linhas por camada (raw x staging). A staging não pode perder linhas.
+    columns:
+      - name: tabela
+        description: Tabela de origem (raw)
+        data_tests: [unique, not_null]
+      - name: linhas_raw
+        description: Linhas na camada raw
+      - name: linhas_staging
+        description: Linhas na camada staging
+      - name: diferenca
+        description: linhas_raw - linhas_staging (esperado 0)
+      - name: status
+        description: OK quando as contagens batem, DIVERGENTE caso contrário
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['OK']
+              config:
+                severity: warn
