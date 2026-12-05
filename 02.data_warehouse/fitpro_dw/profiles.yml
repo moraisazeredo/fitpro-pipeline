@@ -1,0 +1,12 @@
+fitpro_dw:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5433
+      user: "{{ env_var('DBT_USER') }}"
+      password: "{{ env_var('DBT_PASSWORD') }}"
+      dbname: fitpro_dw
+      schema: public
+      threads: 4
