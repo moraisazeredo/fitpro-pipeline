@@ -1,0 +1,212 @@
+version: 2
+
+models:
+  - name: stg_unidade
+    description: Unidades da FitPro, tipadas e padronizadas.
+    config:
+      contract:
+        enforced: true
+    data_tests:
+      - dbt_utils.equal_rowcount:
+          arguments:
+            compare_model: source('raw', 'dim_unidade')
+    columns:
+      - name: id_unidade
+        data_type: integer
+        description: Chave da unidade
+      - name: nome_unidade
+        data_type: text
+        description: Nome da unidade
+      - name: cidade
+        data_type: text
+        description: Cidade
+      - name: area_m2
+        data_type: integer
+        description: Área da unidade em m²
+      - name: capacidade_simultanea
+        data_type: integer
+        description: Lotação máxima simultânea de alunos
+      - name: data_inauguracao
+        data_type: date
+        description: Data de inauguração
+      - name: possui_piscina
+        data_type: boolean
+        description: Se a unidade possui piscina (S/N convertido para boolean)
+
+  - name: stg_plano
+    description: Planos de assinatura, tipados e padronizados.
+    config:
+      contract:
+        enforced: true
+    data_tests:
+      - dbt_utils.equal_rowcount:
+          arguments:
+            compare_model: source('raw', 'dim_plano')
+    columns:
+      - name: id_plano
+        data_type: integer
+        description: Chave do plano
+      - name: nome_plano
+        data_type: text
+        description: Nome do plano
+      - name: valor_mensal
+        data_type: numeric(10,2)
+        description: Mensalidade de tabela em R$
+      - name: fidelidade_meses
+        data_type: integer
+        description: Meses de fidelidade (0 = sem fidelidade)
+      - name: acesso_todas_unidades
+        data_type: boolean
+        description: Se o plano permite treinar em qualquer unidade (S/N convertido para boolean)
+      - name: inclui_aulas_coletivas
+        data_type: boolean
+        description: Se o plano inclui aulas coletivas (S/N convertido para boolean)
+
+  - name: stg_aluno
+    description: Alunos, tipados e padronizados. data_cancelamento nula = contrato ativo (validação 3).
+    config:
+      contract:
+        enforced: true
+    data_tests:
+      - dbt_utils.equal_rowcount:
+          arguments:
+            compare_model: source('raw', 'dim_aluno')
+    columns:
+      - name: id_aluno
+        data_type: integer
+        description: Chave do aluno
+      - name: nome_aluno
+        data_type: text
+        description: Nome do aluno
+      - name: sexo
+        data_type: text
+        description: Sexo (F/M)
+      - name: data_nascimento
+        data_type: date
+        description: Data de nascimento
+      - name: bairro
+        data_type: text
+        description: Bairro de residência
+      - name: data_matricula
+        data_type: date
+        description: Data da matrícula
+      - name: id_plano
+        data_type: integer
+        description: Chave do plano (FK stg_plano)
+      - name: id_unidade_origem
+        data_type: integer
+        description: Unidade onde o aluno se matriculou (FK stg_unidade)
+      - name: objetivo
+        data_type: text
+        description: Objetivo declarado na matrícula
+      - name: data_cancelamento
+        data_type: date
+        description: Data de cancelamento do contrato (nula = contrato ativo)
+      - name: status
+        data_type: text
+        description: Situação atual do aluno
+
+  - name: stg_calendario
+    description: Calendário de 2025, tipado e padronizado.
+    config:
+      contract:
+        enforced: true
+    data_tests:
+      - dbt_utils.equal_rowcount:
+          arguments:
+            compare_model: source('raw', 'dim_calendario')
+    columns:
+      - name: data
+        data_type: date
+        description: Data (chave)
+      - name: ano
+        data_type: integer
+        description: Ano
+      - name: mes
+        data_type: integer
+        description: Mês
+      - name: nome_mes
+        data_type: text
+        description: Nome abreviado do mês
+      - name: trimestre
+        data_type: integer
+        description: Trimestre
+      - name: dia_semana
+        data_type: text
+        description: Dia da semana
+      - name: fim_de_semana
+        data_type: boolean
+        description: Se é fim de semana (S/N convertido para boolean)
+      - name: feriado
+        data_type: boolean
+        description: Se é feriado (S/N convertido para boolean)
+
+  - name: stg_checkins
+    description: Check-ins (1 linha por entrada), tipados e padronizados.
+    config:
+      contract:
+        enforced: true
+    data_tests:
+      - dbt_utils.equal_rowcount:
+          arguments:
+            compare_model: source('raw', 'fato_checkins')
+    columns:
+      - name: id_checkin
+        data_type: integer
+        description: Chave do check-in
+      - name: id_aluno
+        data_type: integer
+        description: Chave do aluno (FK stg_aluno)
+      - name: id_unidade
+        data_type: integer
+        description: Chave da unidade (FK stg_unidade)
+      - name: data
+        data_type: date
+        description: Data do check-in (FK stg_calendario)
+      - name: hora_entrada
+        data_type: time
+        description: Hora de entrada
+      - name: hora_saida
+        data_type: time
+        description: Hora de saída; pode faltar (validação 2, regra definida na ocupação)
+      - name: modalidade
+        data_type: text
+        description: Modalidade praticada
+
+  - name: stg_pagamentos
+    description: Mensalidades (1 linha por mensalidade), tipadas e padronizadas.
+    config:
+      contract:
+        enforced: true
+    data_tests:
+      - dbt_utils.equal_rowcount:
+          arguments:
+            compare_model: source('raw', 'fato_pagamentos')
+    columns:
+      - name: id_pagamento
+        data_type: integer
+        description: Chave do pagamento
+      - name: id_aluno
+        data_type: integer
+        description: Chave do aluno (FK stg_aluno)
+      - name: competencia
+        data_type: text
+        description: Mês de referência da mensalidade (AAAA-MM)
+      - name: competencia_inicio
+        data_type: date
+        description: Primeiro dia do mês da competência, para facilitar joins com datas
+      - name: data_vencimento
+        data_type: date
+        description: Data de vencimento
+      - name: data_pagamento
+        data_type: date
+        description: Data em que foi pago; pode faltar
+      - name: valor
+        data_type: numeric(10,2)
+        description: Valor cobrado/pago em R$ (inclui multa e juros)
+      - name: status_pagamento
+        data_type: text
+        description: Situação do pagamento (Pago, Pago em atraso, Em aberto, Estornado)
+      - name: metodo
+        data_type: text
+        description: Meio de pagamento
