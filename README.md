@@ -66,6 +66,7 @@ flowchart LR
 | **Docker** | Banco e Airflow reproduzíveis do zero com um comando. |
 | **uv** (Python 3.12) | Ambiente Python fixo (`uv.lock`), sem depender do Python global. |
 | **Streamlit** + Plotly | Painel em código versionado, sobe com um comando e lê só a camada de consumo. |
+| **GitHub Actions** | A cada push ou PR no `main`, sobe um Postgres 17 vazio, cria e carrega a raw, roda `dbt build` e publica o `target/` como artifact `dbt-target`. Prova automática de que o projeto roda do zero. |
 
 ## 3. Como rodar do zero
 
@@ -190,14 +191,15 @@ Relatório completo com os números: [docs/relatorio_qualidade.md](docs/relatori
 (`assert_receita_reconcilia`); cancelamentos do ano = staging (`assert_cancelamentos_reconcilia`);
 horas-aluno da ocupação = duração dos check-ins (`assert_ocupacao_reconcilia`).
 
-**Testes:** `dbt build` com **144 itens verdes** (21 modelos e 123 testes), nenhum `warn` disparado.
+**Testes:** `dbt build` com **144 itens verdes** (21 modelos e 123 testes), nenhum `warn` disparado,
+rodando na máquina, na DAG do Airflow e no CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)).
 Severidade: `error` para PK, domínio, faixas, contratos e reconciliações; `warn` para FK e validações 3, 6 e 7 (D6).
 
 ## 7. Requisitos R1 a R9
 
 | Req | Onde está | Evidência |
 |---|---|---|
-| R1 · 6 tabelas com tipos corretos | `sql/raw_ddl.sql`, `models/staging/` | contratos do dbt nos 6 `stg_*`; `equal_rowcount` raw = staging; consulta em `information_schema.columns` |
+| R1 · 6 tabelas com tipos corretos | `sql/raw_ddl.sql`, `models/staging/` | contratos do dbt nos 6 `stg_*`; `equal_rowcount` raw = staging; consulta em `information_schema.columns`; CI carregando do zero a cada PR |
 | R2 · unicidade, integridade, relatório | `models/staging/staging.yml`, `tests/`, `models/quality/` | [docs/relatorio_qualidade.md](docs/relatorio_qualidade.md) |
 | R3 · receita mensal por unidade | `models/marts/cons_receita_mensal.sql` | 144 linhas (`expect_table_row_count_to_equal`), `assert_receita_reconcilia`, [exports/cons_receita_mensal.csv](exports/cons_receita_mensal.csv) |
 | R4 · inadimplência mensal | `cons_receita_mensal.pct_inadimplencia` | `accepted_range` 0 a 100; mesmo CSV |
