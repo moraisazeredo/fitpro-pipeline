@@ -8,4 +8,7 @@ __pycache__/
 02.data_warehouse/fitpro_dw/dbt_packages/
 02.data_warehouse/fitpro_dw/logs/
 # Astro
-03.airflow/airflow_settings.yaml
+03.airflow/airflow_settings.yaml# logs do dbt rodado fora da pasta do projeto
+logs/
+02.data_warehouse/fitpro_dw/.user.yml
+03.airflow/.astro/config.yaml.lock

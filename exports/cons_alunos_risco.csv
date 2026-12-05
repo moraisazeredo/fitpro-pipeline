@@ -1,0 +1,1115 @@
+id_aluno,nome_aluno,nome_plano,nome_unidade,ultimo_checkin,dias_sem_treino
+21,Fernanda Rocha Pinto,Anual Basico,FitPro Camacari,2025-11-21,40
+23,Gabriela Barbosa Carvalho,Plus,FitPro Paralela,2025-11-22,39
+30,Caio Vieira Melo,Plus,FitPro Imbui,2025-12-04,27
+53,Yasmin Moreira Almeida,Black,FitPro Stiep,2025-11-26,35
+57,Carla Rocha Ramos,Anual Basico,FitPro Imbui,2025-01-14,351
+64,Ana Souza Rodrigues,Black,FitPro Graca,2025-11-07,54
+79,Renato Freitas Gomes,Anual Basico,FitPro Pituba,2025-12-06,25
+81,Hugo Gomes Souza,Basico,FitPro Paralela,2025-12-03,28
+85,Karina Ribeiro Mendes,Black,FitPro Graca,2025-12-06,25
+103,Isabela Cardoso Oliveira,Black,FitPro Graca,2025-10-07,85
+106,Beatriz Moura Moura,Plus,FitPro Lauro Centro,2025-12-08,23
+140,Heitor Ribeiro Pereira,Anual Basico,FitPro Lauro Centro,2025-11-10,51
+144,Heitor Freitas Batista,Black,FitPro Barra,2025-12-07,24
+146,Beatriz Costa Monteiro,Basico,FitPro Graca,2025-12-06,25
+156,Arthur Rocha Mendes,Plus,FitPro Feira Centro,2025-11-02,59
+159,Alice Costa Batista,Anual Basico,FitPro Stiep,2025-11-30,31
+164,Natalia Araujo Silva,Plus,FitPro Imbui,2025-12-04,27
+168,Gustavo Silva Nascimento,Plus,FitPro Vilas,2025-08-09,144
+180,Valentina Teixeira Nascimento,Anual Basico,FitPro Feira Centro,2025-11-30,31
+181,Paulo Pinto Melo,Basico,FitPro Imbui,2025-08-26,127
+183,Bernardo Silva Gomes,Universitario,FitPro Imbui,2025-12-01,30
+221,Lucas Monteiro Ribeiro,Basico,FitPro Pituba,2025-11-24,37
+223,Arthur Mendes Santos,Black,FitPro Itaigara,2025-11-27,34
+240,Daniela Barbosa Ribeiro,Anual Basico,FitPro Vilas,2025-11-13,48
+254,Cecilia Silva Moreira,Basico,FitPro Camacari,2025-11-03,58
+264,Leonardo Dias Melo,Plus,FitPro Camacari,2025-12-02,29
+275,Yasmin Martins Rodrigues,Anual Basico,FitPro Feira Centro,2025-11-25,36
+301,Lucas Monteiro Rocha,Basico,FitPro Camacari,2025-09-14,108
+336,Olivia Moreira Moura,Basico,FitPro Lauro Centro,2025-12-08,23
+338,Elisa Lima Lima,Basico,FitPro Pituba,2025-11-21,40
+340,Patricia Ribeiro Moura,Universitario,FitPro Pituba,2025-10-22,70
+351,Elisa Melo Melo,Basico,FitPro Camacari,2025-11-06,55
+353,Cecilia Teixeira Rocha,Basico,FitPro Pituba,2025-11-23,38
+393,Davi Melo Oliveira,Basico,FitPro Stiep,2025-12-04,27
+408,Mariana Moura Teixeira,Plus,FitPro Graca,2025-10-13,79
+410,Karina Moreira Araujo,Basico,FitPro Graca,2025-12-09,22
+428,Bernardo Pereira Freitas,Basico,FitPro Feira Centro,2025-12-08,23
+430,Diego Freitas Moura,Basico,FitPro Lauro Centro,2025-11-10,51
+433,Helena Almeida Silva,Basico,FitPro Vilas,2025-11-27,34
+440,Gustavo Cardoso Carvalho,Plus,FitPro Stiep,2025-12-05,26
+451,Igor Freitas Gomes,Universitario,FitPro Feira Centro,2025-09-16,106
+459,Diego Barbosa Mendes,Basico,FitPro Stiep,2025-11-04,57
+461,Igor Rocha Martins,Anual Basico,FitPro Imbui,2025-11-23,38
+471,Isabela Monteiro Ramos,Basico,FitPro Pituba,2025-12-06,25
+488,Lucas Teixeira Freitas,Plus,FitPro Camacari,2025-12-08,23
+501,Mariana Moura Barbosa,Plus,FitPro Vilas,2025-12-05,26
+505,Cecilia Costa Pinto,Black,FitPro Graca,2025-11-25,36
+516,Rafaela Vieira Carvalho,Basico,FitPro Brotas,2025-11-14,47
+564,Vinicius Barbosa Melo,Anual Basico,FitPro Pituba,2025-12-09,22
+580,Eduarda Souza Almeida,Plus,FitPro Barra,2025-12-05,26
+585,Igor Oliveira Pinto,Anual Basico,FitPro Barra,2025-10-22,70
+598,Mariana Santos Moura,Plus,FitPro Lauro Centro,2025-12-04,27
+601,Cecilia Ramos Costa,Basico,FitPro Brotas,2025-11-30,31
+610,Giovana Vieira Rodrigues,Universitario,FitPro Brotas,2025-11-19,42
+625,Fernanda Pinto Almeida,Plus,FitPro Imbui,2025-12-09,22
+626,Yasmin Rodrigues Santos,Universitario,FitPro Camacari,2025-06-15,199
+655,Igor Moreira Martins,Anual Basico,FitPro Brotas,2025-11-22,39
+657,Gabriela Silva Vieira,Basico,FitPro Lauro Centro,2025-11-05,56
+666,Davi Martins Moura,Black,FitPro Camacari,2025-11-30,31
+669,Otavio Batista Ramos,Plus,FitPro Stiep,2025-11-24,37
+682,Yasmin Pereira Almeida,Plus,FitPro Graca,2025-11-11,50
+698,William Oliveira Rocha,Plus,FitPro Paralela,2025-11-28,33
+699,Sofia Rodrigues Moreira,Basico,FitPro Brotas,,
+721,Beatriz Vieira Pinto,Universitario,FitPro Camacari,2025-12-03,28
+724,Karina Dias Pinto,Anual Basico,FitPro Lauro Centro,2025-12-06,25
+727,Juliana Gomes Pinto,Anual Basico,FitPro Pituba,2025-11-15,46
+784,Bernardo Araujo Batista,Plus,FitPro Imbui,2025-11-27,34
+785,Heitor Araujo Moreira,Anual Basico,FitPro Itaigara,2025-11-02,59
+790,Ana Ribeiro Araujo,Plus,FitPro Itaigara,,
+799,Valentina Vieira Lima,Plus,FitPro Feira Centro,2025-12-02,29
+802,Helena Moura Pereira,Basico,FitPro Imbui,2025-10-22,70
+805,Bruno Barbosa Cardoso,Plus,FitPro Barra,2025-12-02,29
+837,Juliana Moura Ramos,Anual Basico,FitPro Graca,2025-10-28,64
+861,Fabio Ramos Cardoso,Black,FitPro Barra,2025-12-07,24
+895,Karina Souza Ribeiro,Basico,FitPro Vilas,2025-11-18,43
+914,Yasmin Souza Vieira,Plus,FitPro Vilas,2025-11-19,42
+916,Cecilia Pinto Almeida,Anual Basico,FitPro Paralela,2025-12-02,29
+917,Paulo Moreira Santos,Plus,FitPro Lauro Centro,2025-11-16,45
+924,Sofia Teixeira Melo,Basico,FitPro Feira Centro,2025-11-07,54
+939,Heitor Lima Rocha,Basico,FitPro Feira Centro,2025-12-07,24
+948,Felipe Araujo Rocha,Basico,FitPro Paralela,2025-12-02,29
+951,Larissa Santos Cardoso,Basico,FitPro Lauro Centro,2025-12-08,23
+971,Felipe Moreira Costa,Basico,FitPro Stiep,2025-11-18,43
+984,Olivia Cardoso Ramos,Basico,FitPro Barra,2025-11-24,37
+986,Paulo Vieira Freitas,Anual Basico,FitPro Lauro Centro,2025-12-01,30
+987,Diego Batista Rodrigues,Plus,FitPro Lauro Centro,2025-12-04,27
+1005,Fabio Carvalho Teixeira,Basico,FitPro Imbui,2025-12-06,25
+1026,Matheus Santos Teixeira,Basico,FitPro Itaigara,2025-07-11,173
+1027,Enzo Silva Vieira,Anual Basico,FitPro Barra,2025-12-05,26
+1058,Leonardo Gomes Pinto,Anual Basico,FitPro Imbui,2025-12-04,27
+1060,Daniela Vieira Freitas,Anual Basico,FitPro Brotas,2025-12-08,23
+1084,Olivia Rocha Lima,Universitario,FitPro Vilas,2025-11-17,44
+1089,Bernardo Pinto Gomes,Plus,FitPro Graca,2025-11-08,53
+1090,Carla Costa Vieira,Universitario,FitPro Barra,2025-11-14,47
+1103,Felipe Melo Souza,Anual Basico,FitPro Camacari,2025-11-27,34
+1116,Igor Gomes Ribeiro,Plus,FitPro Barra,2025-12-08,23
+1124,Eduarda Ribeiro Lima,Anual Basico,FitPro Graca,2025-11-26,35
+1129,Bruno Vieira Pereira,Universitario,FitPro Vilas,2025-11-23,38
+1151,Arthur Almeida Nascimento,Anual Basico,FitPro Paralela,2025-08-17,136
+1172,Helena Teixeira Rocha,Basico,FitPro Imbui,2025-11-25,36
+1173,Patricia Oliveira Pinto,Plus,FitPro Barra,,
+1174,Alice Silva Pereira,Anual Basico,FitPro Graca,,
+1180,Helena Barbosa Rodrigues,Basico,FitPro Camacari,2025-12-08,23
+1183,Paulo Souza Almeida,Anual Basico,FitPro Imbui,2025-11-07,54
+1198,Fabio Barbosa Melo,Basico,FitPro Lauro Centro,2025-11-15,46
+1210,Paulo Rodrigues Mendes,Anual Basico,FitPro Graca,2025-11-22,39
+1231,Sofia Araujo Dias,Basico,FitPro Lauro Centro,2025-11-17,44
+1240,Patricia Teixeira Mendes,Basico,FitPro Imbui,2025-11-17,44
+1254,Daniela Moura Silva,Universitario,FitPro Lauro Centro,2025-11-21,40
+1255,Beatriz Teixeira Monteiro,Plus,FitPro Stiep,2025-08-01,152
+1260,Rafaela Teixeira Martins,Universitario,FitPro Itaigara,2025-11-23,38
+1267,Karina Gomes Rodrigues,Black,FitPro Lauro Centro,2025-11-29,32
+1311,Fernanda Martins Araujo,Plus,FitPro Barra,2025-12-02,29
+1322,Fabio Dias Freitas,Basico,FitPro Imbui,2025-09-25,97
+1323,Tatiane Pereira Moreira,Plus,FitPro Imbui,2025-11-26,35
+1329,Patricia Ramos Gomes,Basico,FitPro Itaigara,2025-12-04,27
+1378,Karina Ramos Rodrigues,Plus,FitPro Barra,2025-11-13,48
+1381,Natalia Melo Souza,Universitario,FitPro Pituba,2025-11-06,55
+1391,Thiago Moreira Cardoso,Plus,FitPro Imbui,2025-12-03,28
+1394,Matheus Rodrigues Carvalho,Plus,FitPro Brotas,2025-11-23,38
+1411,Enzo Oliveira Dias,Universitario,FitPro Vilas,2025-07-02,182
+1422,Natalia Carvalho Ribeiro,Black,FitPro Graca,2025-12-06,25
+1448,Larissa Mendes Barbosa,Universitario,FitPro Feira Centro,2025-12-09,22
+1451,Felipe Almeida Monteiro,Basico,FitPro Lauro Centro,2025-12-08,23
+1454,Karina Freitas Lima,Plus,FitPro Graca,2025-11-28,33
+1461,Olivia Souza Oliveira,Universitario,FitPro Feira Centro,2025-12-02,29
+1462,Sofia Gomes Araujo,Basico,FitPro Stiep,2025-11-30,31
+1465,Beatriz Lima Vieira,Basico,FitPro Itaigara,2025-12-09,22
+1478,Karina Nascimento Silva,Black,FitPro Camacari,2025-11-26,35
+1485,Daniela Almeida Dias,Anual Basico,FitPro Lauro Centro,2025-12-04,27
+1509,Ana Rocha Monteiro,Plus,FitPro Paralela,2025-02-21,313
+1516,Alice Moura Oliveira,Anual Basico,FitPro Paralela,2025-11-20,41
+1545,Lucas Almeida Martins,Plus,FitPro Camacari,2025-12-09,22
+1577,William Barbosa Araujo,Plus,FitPro Lauro Centro,2025-11-19,42
+1578,Valentina Moura Dias,Basico,FitPro Stiep,2025-12-04,27
+1584,João Cardoso Melo,Plus,FitPro Imbui,2025-12-09,22
+1595,Renato Monteiro Moura,Anual Basico,FitPro Feira Centro,2025-11-13,48
+1616,Valentina Barbosa Martins,Universitario,FitPro Camacari,2025-11-29,32
+1618,Alice Batista Moreira,Basico,FitPro Pituba,2025-11-30,31
+1623,Daniela Dias Lima,Plus,FitPro Paralela,2025-12-07,24
+1637,Igor Pereira Oliveira,Basico,FitPro Graca,2025-11-17,44
+1669,Natalia Oliveira Rodrigues,Basico,FitPro Graca,2025-09-30,92
+1680,Sofia Melo Melo,Anual Basico,FitPro Stiep,2025-12-02,29
+1694,Giovana Freitas Dias,Basico,FitPro Brotas,,
+1717,Samuel Silva Araujo,Anual Basico,FitPro Itaigara,2025-12-07,24
+1728,Fernanda Gomes Pereira,Plus,FitPro Paralela,2025-11-29,32
+1737,Renato Rodrigues Ribeiro,Basico,FitPro Camacari,2025-12-04,27
+1740,Beatriz Santos Ribeiro,Plus,FitPro Pituba,,
+1752,Beatriz Barbosa Nascimento,Basico,FitPro Vilas,2025-04-27,248
+1765,Cecilia Barbosa Ramos,Basico,FitPro Paralela,2025-11-29,32
+1785,Olivia Rocha Oliveira,Black,FitPro Stiep,2025-10-07,85
+1797,Alice Batista Nascimento,Black,FitPro Pituba,2025-11-29,32
+1799,Carla Santos Dias,Plus,FitPro Pituba,2025-12-04,27
+1804,Leonardo Dias Moura,Basico,FitPro Pituba,2025-11-30,31
+1823,Natalia Ribeiro Silva,Plus,FitPro Itaigara,2025-12-07,24
+1825,Gabriela Araujo Rocha,Basico,FitPro Barra,2025-12-07,24
+1827,Gabriela Souza Cardoso,Basico,FitPro Imbui,2025-12-09,22
+1829,Felipe Dias Vieira,Anual Basico,FitPro Stiep,2025-10-07,85
+1834,Helena Rocha Rodrigues,Basico,FitPro Graca,2025-11-10,51
+1839,Bruno Ribeiro Barbosa,Black,FitPro Brotas,2025-12-07,24
+1853,William Souza Almeida,Plus,FitPro Barra,2025-12-02,29
+1855,Bruno Santos Freitas,Basico,FitPro Lauro Centro,2025-11-06,55
+1859,Hugo Batista Santos,Basico,FitPro Graca,2025-10-17,75
+1876,Tatiane Ribeiro Santos,Black,FitPro Barra,,
+1879,Leonardo Pereira Vieira,Plus,FitPro Pituba,2025-11-28,33
+1881,Tatiane Rocha Silva,Anual Basico,FitPro Vilas,2025-12-07,24
+1887,Sofia Cardoso Melo,Basico,FitPro Graca,2025-11-01,60
+1896,Arthur Carvalho Dias,Plus,FitPro Pituba,2025-08-11,142
+1898,Giovana Gomes Silva,Basico,FitPro Imbui,2025-12-05,26
+1907,Fabio Melo Ribeiro,Universitario,FitPro Graca,2025-11-16,45
+1912,Thiago Lima Pinto,Plus,FitPro Pituba,2025-11-13,48
+1917,Caio Moreira Pereira,Basico,FitPro Stiep,2025-12-08,23
+1923,Tatiane Rocha Cardoso,Universitario,FitPro Vilas,2025-12-02,29
+1940,Patricia Dias Dias,Basico,FitPro Imbui,2025-12-08,23
+1948,Enzo Melo Melo,Basico,FitPro Graca,2025-11-29,32
+1951,Davi Pinto Vieira,Basico,FitPro Graca,2025-12-05,26
+1960,Lucas Pereira Pinto,Anual Basico,FitPro Stiep,2025-10-24,68
+1965,Karina Ramos Vieira,Anual Basico,FitPro Vilas,2025-11-24,37
+1969,Lucas Mendes Araujo,Basico,FitPro Camacari,2025-09-30,92
+1981,Nicolas Ribeiro Ribeiro,Basico,FitPro Barra,2025-11-27,34
+1989,William Oliveira Carvalho,Basico,FitPro Stiep,2025-09-30,92
+2028,Enzo Costa Pinto,Basico,FitPro Itaigara,2025-11-28,33
+2032,Felipe Pereira Moreira,Anual Basico,FitPro Lauro Centro,,
+2060,Natalia Cardoso Freitas,Basico,FitPro Pituba,2025-11-15,46
+2075,Renato Oliveira Souza,Anual Basico,FitPro Graca,2025-12-08,23
+2079,Tatiane Lima Silva,Basico,FitPro Camacari,2025-10-04,88
+2107,Gustavo Ramos Pereira,Basico,FitPro Lauro Centro,2025-12-07,24
+2108,Fabio Monteiro Araujo,Plus,FitPro Vilas,2025-11-16,45
+2116,Matheus Carvalho Carvalho,Plus,FitPro Graca,2025-12-08,23
+2125,Matheus Rodrigues Santos,Black,FitPro Vilas,2025-11-26,35
+2128,João Vieira Ramos,Plus,FitPro Itaigara,2025-11-16,45
+2129,Helena Costa Silva,Anual Basico,FitPro Imbui,2025-11-10,51
+2150,Beatriz Dias Rocha,Anual Basico,FitPro Vilas,2025-12-09,22
+2167,Elisa Moreira Vieira,Basico,FitPro Graca,2025-03-20,286
+2171,Helena Dias Araujo,Anual Basico,FitPro Barra,2025-12-02,29
+2181,Heitor Ribeiro Nascimento,Basico,FitPro Itaigara,2025-10-28,64
+2184,Daniela Ramos Silva,Basico,FitPro Paralela,2025-12-09,22
+2186,Elisa Ribeiro Lima,Basico,FitPro Imbui,2025-11-24,37
+2188,Karina Silva Costa,Plus,FitPro Itaigara,2025-11-25,36
+2196,Gustavo Almeida Martins,Plus,FitPro Itaigara,2025-12-03,28
+2235,Yasmin Costa Moreira,Plus,FitPro Lauro Centro,2025-12-05,26
+2247,Arthur Carvalho Silva,Plus,FitPro Brotas,2025-10-15,77
+2251,Hugo Monteiro Nascimento,Plus,FitPro Vilas,2025-12-02,29
+2257,Helena Ramos Mendes,Basico,FitPro Vilas,2025-11-20,41
+2264,Bernardo Ribeiro Almeida,Universitario,FitPro Stiep,2025-12-08,23
+2268,William Mendes Vieira,Anual Basico,FitPro Imbui,2025-12-06,25
+2269,Igor Silva Vieira,Basico,FitPro Barra,2025-10-25,67
+2272,Carla Mendes Rocha,Anual Basico,FitPro Itaigara,2025-11-15,46
+2284,Cecilia Teixeira Nascimento,Plus,FitPro Barra,2025-12-03,28
+2289,Samuel Melo Martins,Anual Basico,FitPro Lauro Centro,2025-11-20,41
+2297,Larissa Rocha Barbosa,Basico,FitPro Graca,2025-04-06,269
+2298,Larissa Batista Melo,Basico,FitPro Barra,2025-12-06,25
+2299,Tatiane Silva Silva,Basico,FitPro Feira Centro,2025-12-01,30
+2320,Beatriz Costa Rocha,Anual Basico,FitPro Brotas,2025-09-19,103
+2323,Heitor Lima Rodrigues,Basico,FitPro Pituba,2025-12-06,25
+2348,Nicolas Martins Batista,Anual Basico,FitPro Imbui,2025-12-05,26
+2355,Yasmin Monteiro Oliveira,Plus,FitPro Vilas,2025-11-26,35
+2379,Thiago Araujo Gomes,Universitario,FitPro Itaigara,2025-12-08,23
+2403,Natalia Cardoso Rocha,Anual Basico,FitPro Itaigara,2025-08-24,129
+2404,Beatriz Vieira Dias,Anual Basico,FitPro Pituba,2025-11-18,43
+2446,Yasmin Batista Ramos,Plus,FitPro Barra,2025-11-29,32
+2453,Hugo Martins Costa,Universitario,FitPro Vilas,2025-10-10,82
+2460,Caio Lima Pereira,Universitario,FitPro Brotas,2025-11-30,31
+2465,Daniela Batista Silva,Anual Basico,FitPro Feira Centro,2025-11-10,51
+2466,Mariana Lima Batista,Anual Basico,FitPro Pituba,2025-11-19,42
+2480,Paulo Almeida Barbosa,Basico,FitPro Itaigara,2025-11-11,50
+2487,Elisa Monteiro Cardoso,Black,FitPro Itaigara,2025-11-21,40
+2494,Mariana Almeida Moura,Plus,FitPro Vilas,2025-11-17,44
+2498,Valentina Barbosa Santos,Anual Basico,FitPro Pituba,2025-12-01,30
+2502,Fabio Pinto Carvalho,Basico,FitPro Feira Centro,,
+2520,Samuel Araujo Araujo,Anual Basico,FitPro Pituba,2025-12-08,23
+2522,Paulo Cardoso Cardoso,Plus,FitPro Lauro Centro,2025-12-05,26
+2527,Renato Vieira Ribeiro,Plus,FitPro Imbui,2025-12-06,25
+2534,Tatiane Costa Nascimento,Universitario,FitPro Stiep,2025-12-01,30
+2553,Thiago Ribeiro Pereira,Anual Basico,FitPro Imbui,,
+2566,Eduarda Ramos Nascimento,Basico,FitPro Feira Centro,2025-12-06,25
+2578,Fernanda Santos Nascimento,Universitario,FitPro Vilas,2025-12-08,23
+2582,Elisa Monteiro Moura,Plus,FitPro Lauro Centro,2025-12-04,27
+2600,Leonardo Gomes Araujo,Plus,FitPro Vilas,2025-05-13,232
+2602,Arthur Araujo Martins,Universitario,FitPro Paralela,2025-12-03,28
+2617,Vinicius Santos Gomes,Basico,FitPro Barra,2025-11-26,35
+2622,Valentina Almeida Moura,Black,FitPro Brotas,2025-12-03,28
+2642,Arthur Lima Barbosa,Basico,FitPro Imbui,2025-11-28,33
+2651,Mariana Monteiro Rocha,Universitario,FitPro Vilas,2025-10-17,75
+2661,Thiago Silva Dias,Anual Basico,FitPro Vilas,2025-11-03,58
+2664,Gabriela Teixeira Monteiro,Black,FitPro Brotas,2025-11-06,55
+2685,William Dias Oliveira,Black,FitPro Imbui,2025-12-01,30
+2694,Otavio Silva Freitas,Plus,FitPro Feira Centro,2025-12-07,24
+2705,Fernanda Moreira Rodrigues,Plus,FitPro Pituba,2025-12-01,30
+2724,Isabela Rodrigues Pereira,Basico,FitPro Barra,2025-11-30,31
+2725,João Teixeira Nascimento,Plus,FitPro Paralela,2025-11-29,32
+2734,Felipe Souza Lima,Universitario,FitPro Barra,2025-12-04,27
+2742,Bernardo Silva Silva,Basico,FitPro Pituba,2025-11-08,53
+2751,Matheus Rocha Araujo,Anual Basico,FitPro Itaigara,2025-12-09,22
+2758,Rafaela Santos Souza,Plus,FitPro Paralela,2025-11-28,33
+2776,Diego Moreira Freitas,Anual Basico,FitPro Barra,2025-11-15,46
+2782,Gustavo Nascimento Melo,Plus,FitPro Camacari,2025-12-06,25
+2783,Eduarda Freitas Pinto,Anual Basico,FitPro Brotas,2025-08-31,122
+2788,Daniela Rodrigues Moreira,Black,FitPro Camacari,2025-12-05,26
+2791,Leonardo Martins Oliveira,Basico,FitPro Brotas,2025-11-22,39
+2817,Juliana Oliveira Moura,Basico,FitPro Pituba,2025-09-27,95
+2828,Vinicius Oliveira Melo,Universitario,FitPro Barra,2025-12-02,29
+2851,Gabriela Souza Araujo,Basico,FitPro Lauro Centro,2025-12-08,23
+2856,Valentina Melo Barbosa,Basico,FitPro Pituba,2025-12-06,25
+2909,Paulo Mendes Santos,Anual Basico,FitPro Imbui,2025-11-09,52
+2923,Caio Moura Dias,Plus,FitPro Paralela,2025-11-10,51
+2935,Caio Araujo Melo,Universitario,FitPro Camacari,2025-12-02,29
+2939,Bernardo Ramos Ribeiro,Basico,FitPro Feira Centro,2025-11-19,42
+2940,Alice Lima Araujo,Basico,FitPro Pituba,2025-11-24,37
+2946,Davi Pinto Silva,Basico,FitPro Paralela,2025-11-07,54
+2953,Diego Rodrigues Rodrigues,Anual Basico,FitPro Stiep,2025-12-04,27
+2956,Enzo Mendes Freitas,Basico,FitPro Paralela,2025-10-12,80
+2961,Heitor Carvalho Santos,Plus,FitPro Barra,2025-07-10,174
+2968,Igor Nascimento Ribeiro,Black,FitPro Paralela,2025-12-05,26
+2984,Samuel Mendes Dias,Plus,FitPro Stiep,2025-11-07,54
+2998,Bruno Araujo Mendes,Universitario,FitPro Brotas,2025-12-07,24
+3006,Alice Vieira Melo,Universitario,FitPro Vilas,2025-12-02,29
+3007,Rafaela Nascimento Rodrigues,Plus,FitPro Lauro Centro,2025-11-01,60
+3018,Diego Moura Souza,Anual Basico,FitPro Stiep,2025-11-12,49
+3030,Caio Pereira Santos,Universitario,FitPro Graca,2025-08-28,125
+3054,Davi Nascimento Almeida,Basico,FitPro Stiep,2025-12-05,26
+3062,Enzo Moura Cardoso,Basico,FitPro Itaigara,2025-12-06,25
+3070,Diego Pinto Melo,Basico,FitPro Vilas,2025-11-29,32
+3071,Tatiane Moreira Ramos,Universitario,FitPro Paralela,2025-11-30,31
+3073,João Carvalho Almeida,Plus,FitPro Lauro Centro,2025-12-03,28
+3127,Tatiane Martins Freitas,Anual Basico,FitPro Lauro Centro,2025-12-08,23
+3141,Fernanda Melo Pinto,Basico,FitPro Camacari,2025-12-08,23
+3159,Carla Almeida Dias,Basico,FitPro Barra,2025-12-08,23
+3162,Thiago Moura Ramos,Basico,FitPro Paralela,2025-12-08,23
+3197,Juliana Rodrigues Rocha,Basico,FitPro Graca,2025-11-13,48
+3239,Lucas Pinto Ramos,Plus,FitPro Pituba,2025-12-08,23
+3243,Bernardo Souza Pereira,Basico,FitPro Brotas,2025-10-29,63
+3262,Isabela Vieira Freitas,Universitario,FitPro Feira Centro,2025-12-08,23
+3268,Paulo Monteiro Ribeiro,Universitario,FitPro Stiep,2025-11-22,39
+3278,Caio Moura Gomes,Basico,FitPro Stiep,2025-10-03,89
+3279,Otavio Santos Silva,Black,FitPro Barra,2025-12-05,26
+3285,Fernanda Araujo Souza,Anual Basico,FitPro Feira Centro,,
+3323,Carla Silva Almeida,Black,FitPro Brotas,2025-12-04,27
+3333,Patricia Freitas Teixeira,Anual Basico,FitPro Paralela,2025-11-24,37
+3336,Igor Moura Teixeira,Basico,FitPro Brotas,2025-11-30,31
+3340,Eduarda Ribeiro Gomes,Basico,FitPro Stiep,2025-11-27,34
+3361,Larissa Ribeiro Martins,Plus,FitPro Vilas,2025-10-28,64
+3366,Natalia Pereira Pereira,Anual Basico,FitPro Stiep,2025-12-09,22
+3378,Cecilia Ramos Gomes,Plus,FitPro Barra,2025-11-28,33
+3381,Mariana Moura Pinto,Basico,FitPro Camacari,2025-12-03,28
+3383,Nicolas Vieira Oliveira,Basico,FitPro Pituba,2025-10-12,80
+3400,Leonardo Rodrigues Costa,Plus,FitPro Paralela,2025-12-08,23
+3414,Matheus Ribeiro Martins,Anual Basico,FitPro Barra,2025-11-25,36
+3422,Arthur Martins Monteiro,Plus,FitPro Pituba,2025-11-22,39
+3431,João Melo Araujo,Anual Basico,FitPro Pituba,2025-11-20,41
+3438,Elisa Moreira Cardoso,Basico,FitPro Lauro Centro,2025-11-17,44
+3439,Mariana Araujo Ribeiro,Anual Basico,FitPro Lauro Centro,2025-10-14,78
+3454,Davi Mendes Santos,Plus,FitPro Stiep,,
+3459,Cecilia Pereira Ribeiro,Plus,FitPro Itaigara,2025-12-05,26
+3467,Giovana Rocha Cardoso,Universitario,FitPro Brotas,2025-12-05,26
+3470,Cecilia Batista Vieira,Black,FitPro Pituba,2025-11-18,43
+3489,William Pinto Ramos,Basico,FitPro Barra,2025-11-29,32
+3490,Daniela Ramos Melo,Basico,FitPro Imbui,2025-12-02,29
+3493,Vinicius Rocha Martins,Plus,FitPro Camacari,2025-12-06,25
+3500,Sofia Pinto Araujo,Anual Basico,FitPro Lauro Centro,2025-11-23,38
+3512,Sofia Mendes Oliveira,Anual Basico,FitPro Graca,2025-12-04,27
+3513,Alice Santos Ramos,Anual Basico,FitPro Stiep,2025-11-26,35
+3519,Alice Martins Dias,Basico,FitPro Pituba,2025-12-09,22
+3584,Hugo Monteiro Santos,Basico,FitPro Lauro Centro,2025-12-08,23
+3591,Ana Mendes Costa,Basico,FitPro Pituba,2025-11-28,33
+3592,Enzo Cardoso Oliveira,Plus,FitPro Brotas,2025-09-04,118
+3596,Fernanda Melo Gomes,Basico,FitPro Barra,2025-11-19,42
+3612,Felipe Nascimento Lima,Basico,FitPro Feira Centro,2025-12-07,24
+3632,Juliana Ramos Almeida,Anual Basico,FitPro Brotas,2025-07-04,180
+3643,Nicolas Rodrigues Nascimento,Anual Basico,FitPro Paralela,2025-11-22,39
+3649,Felipe Vieira Barbosa,Black,FitPro Itaigara,2025-07-20,164
+3651,Leonardo Melo Nascimento,Basico,FitPro Pituba,2025-09-24,98
+3652,Karina Martins Lima,Anual Basico,FitPro Paralela,2025-11-27,34
+3656,Helena Santos Lima,Basico,FitPro Itaigara,2025-12-03,28
+3667,Beatriz Gomes Barbosa,Anual Basico,FitPro Camacari,2025-11-09,52
+3670,Fernanda Melo Cardoso,Basico,FitPro Stiep,2025-11-07,54
+3671,Gabriela Araujo Rodrigues,Anual Basico,FitPro Stiep,2025-11-28,33
+3675,Leonardo Costa Barbosa,Universitario,FitPro Graca,2025-09-19,103
+3676,Beatriz Carvalho Cardoso,Basico,FitPro Imbui,2025-12-06,25
+3702,Caio Teixeira Nascimento,Anual Basico,FitPro Pituba,2025-11-11,50
+3755,Lucas Martins Batista,Basico,FitPro Lauro Centro,2025-11-10,51
+3756,Eduarda Souza Silva,Anual Basico,FitPro Barra,2025-11-28,33
+3764,Alice Monteiro Araujo,Basico,FitPro Feira Centro,2025-11-03,58
+3765,Fabio Pereira Freitas,Plus,FitPro Itaigara,2025-11-21,40
+3780,Tatiane Teixeira Vieira,Black,FitPro Paralela,2025-11-25,36
+3800,Yasmin Almeida Cardoso,Basico,FitPro Stiep,2025-12-09,22
+3806,Bernardo Freitas Souza,Plus,FitPro Itaigara,2025-11-18,43
+3827,Renato Monteiro Oliveira,Basico,FitPro Vilas,,
+3849,Matheus Martins Mendes,Black,FitPro Barra,2025-11-23,38
+3851,Gabriela Rodrigues Teixeira,Black,FitPro Graca,2025-12-04,27
+3860,Helena Costa Araujo,Basico,FitPro Lauro Centro,2025-12-03,28
+3862,João Costa Cardoso,Plus,FitPro Barra,2025-11-28,33
+3873,Enzo Silva Barbosa,Black,FitPro Pituba,2025-11-28,33
+3880,João Carvalho Carvalho,Plus,FitPro Barra,2025-11-25,36
+3906,Diego Ramos Oliveira,Basico,FitPro Camacari,2025-11-17,44
+3908,Renato Costa Araujo,Plus,FitPro Feira Centro,2025-12-07,24
+3915,Giovana Barbosa Araujo,Universitario,FitPro Itaigara,2025-10-21,71
+3928,Bernardo Monteiro Santos,Basico,FitPro Pituba,2025-08-28,125
+3935,Arthur Cardoso Pinto,Black,FitPro Pituba,2025-09-08,114
+3937,Larissa Vieira Ramos,Basico,FitPro Imbui,2025-11-26,35
+3944,Fabio Moreira Cardoso,Black,FitPro Imbui,2025-10-19,73
+3945,Vinicius Oliveira Pinto,Anual Basico,FitPro Stiep,2025-12-09,22
+3952,Sofia Rocha Rocha,Plus,FitPro Stiep,2025-12-04,27
+3959,Isabela Moreira Batista,Basico,FitPro Barra,2025-11-27,34
+3963,Yasmin Barbosa Nascimento,Plus,FitPro Vilas,2025-12-04,27
+3988,Sofia Gomes Araujo,Black,FitPro Pituba,2025-11-22,39
+3990,Rafaela Ribeiro Rocha,Plus,FitPro Camacari,2025-12-08,23
+4006,Carla Moura Moura,Basico,FitPro Itaigara,2025-11-13,48
+4012,Vinicius Moreira Nascimento,Plus,FitPro Barra,2025-10-03,89
+4029,Larissa Araujo Silva,Anual Basico,FitPro Barra,2025-11-27,34
+4030,Arthur Monteiro Carvalho,Anual Basico,FitPro Lauro Centro,2025-12-07,24
+4034,Lucas Costa Batista,Black,FitPro Stiep,2025-11-11,50
+4035,Giovana Batista Barbosa,Universitario,FitPro Graca,2025-11-24,37
+4058,Renato Monteiro Rocha,Basico,FitPro Barra,2025-12-09,22
+4073,Yasmin Carvalho Oliveira,Basico,FitPro Feira Centro,2025-10-22,70
+4123,Renato Carvalho Mendes,Plus,FitPro Imbui,2025-12-08,23
+4136,João Nascimento Pereira,Plus,FitPro Barra,2025-10-01,91
+4140,Ana Carvalho Mendes,Basico,FitPro Stiep,2025-11-04,57
+4160,Beatriz Melo Rodrigues,Plus,FitPro Imbui,2025-04-29,246
+4167,Olivia Ramos Carvalho,Black,FitPro Itaigara,2025-11-28,33
+4176,Olivia Nascimento Martins,Black,FitPro Stiep,2025-11-28,33
+4184,Rafaela Melo Nascimento,Anual Basico,FitPro Vilas,2025-11-11,50
+4185,Bruno Cardoso Batista,Black,FitPro Barra,2025-11-29,32
+4202,Bernardo Batista Carvalho,Basico,FitPro Imbui,2025-10-12,80
+4213,Olivia Nascimento Vieira,Anual Basico,FitPro Graca,2025-12-09,22
+4218,Hugo Cardoso Moura,Anual Basico,FitPro Feira Centro,2025-12-07,24
+4232,Natalia Freitas Pereira,Plus,FitPro Graca,2025-11-08,53
+4262,Patricia Martins Rodrigues,Plus,FitPro Lauro Centro,2025-12-09,22
+4268,Leonardo Dias Ribeiro,Black,FitPro Graca,2025-11-28,33
+4292,Helena Barbosa Almeida,Plus,FitPro Imbui,2025-12-03,28
+4306,Diego Lima Martins,Basico,FitPro Vilas,2025-11-04,57
+4311,Matheus Nascimento Batista,Anual Basico,FitPro Camacari,2025-11-24,37
+4348,Davi Moura Almeida,Universitario,FitPro Paralela,2025-11-07,54
+4358,William Rocha Araujo,Basico,FitPro Barra,2025-11-09,52
+4372,Fernanda Souza Lima,Black,FitPro Graca,2025-11-30,31
+4375,Vinicius Rodrigues Oliveira,Black,FitPro Stiep,2025-12-04,27
+4399,Alice Rocha Lima,Basico,FitPro Stiep,2025-11-29,32
+4400,Giovana Freitas Araujo,Black,FitPro Imbui,2025-12-01,30
+4416,Rafaela Melo Pereira,Basico,FitPro Stiep,2025-12-04,27
+4423,Sofia Araujo Lima,Basico,FitPro Camacari,2025-11-13,48
+4432,Arthur Santos Ribeiro,Black,FitPro Camacari,2025-10-04,88
+4452,Caio Cardoso Almeida,Plus,FitPro Graca,2025-12-04,27
+4453,Yasmin Moreira Silva,Anual Basico,FitPro Stiep,2025-01-09,356
+4458,Rafaela Costa Gomes,Plus,FitPro Itaigara,2025-12-01,30
+4462,Isabela Teixeira Souza,Basico,FitPro Itaigara,2025-08-06,147
+4467,Daniela Dias Melo,Basico,FitPro Paralela,2025-11-05,56
+4470,Cecilia Batista Teixeira,Basico,FitPro Stiep,2025-12-09,22
+4490,Mariana Souza Pinto,Anual Basico,FitPro Imbui,2025-12-04,27
+4500,Olivia Oliveira Araujo,Basico,FitPro Feira Centro,2025-11-21,40
+4503,Helena Santos Carvalho,Anual Basico,FitPro Imbui,2025-12-08,23
+4518,Giovana Rocha Silva,Anual Basico,FitPro Barra,2025-12-08,23
+4523,Igor Rocha Nascimento,Basico,FitPro Itaigara,2025-10-07,85
+4527,Olivia Mendes Souza,Anual Basico,FitPro Stiep,2025-11-26,35
+4532,Renato Mendes Costa,Anual Basico,FitPro Stiep,2025-05-30,215
+4535,Hugo Melo Martins,Black,FitPro Barra,2025-11-20,41
+4540,Fabio Nascimento Moreira,Plus,FitPro Imbui,2025-12-02,29
+4553,Bruno Ramos Pinto,Basico,FitPro Vilas,2025-12-07,24
+4556,Carla Batista Barbosa,Universitario,FitPro Pituba,2025-12-05,26
+4558,Rafaela Almeida Cardoso,Plus,FitPro Stiep,2025-09-05,117
+4565,Daniela Moura Mendes,Anual Basico,FitPro Pituba,2025-12-06,25
+4596,Heitor Ribeiro Costa,Basico,FitPro Brotas,2025-12-07,24
+4613,Enzo Barbosa Rodrigues,Anual Basico,FitPro Stiep,2025-12-03,28
+4617,Lucas Almeida Moura,Plus,FitPro Paralela,2025-11-25,36
+4643,Daniela Melo Moreira,Basico,FitPro Vilas,2025-11-19,42
+4649,Enzo Teixeira Ribeiro,Universitario,FitPro Feira Centro,2025-11-19,42
+4664,Heitor Mendes Oliveira,Basico,FitPro Barra,2025-12-08,23
+4677,Natalia Melo Almeida,Basico,FitPro Barra,2025-11-30,31
+4682,Samuel Rocha Mendes,Basico,FitPro Feira Centro,2025-11-29,32
+4694,Karina Nascimento Nascimento,Plus,FitPro Vilas,2025-12-06,25
+4718,Patricia Gomes Dias,Basico,FitPro Lauro Centro,2025-08-18,135
+4725,Helena Mendes Nascimento,Plus,FitPro Vilas,2025-12-07,24
+4733,Davi Lima Pereira,Black,FitPro Paralela,2025-11-06,55
+4746,Helena Souza Cardoso,Universitario,FitPro Barra,2025-12-09,22
+4751,Tatiane Almeida Vieira,Plus,FitPro Imbui,2025-11-22,39
+4775,Hugo Monteiro Vieira,Basico,FitPro Paralela,2025-07-11,173
+4781,Giovana Costa Freitas,Universitario,FitPro Imbui,2025-11-13,48
+4812,Renato Moura Moreira,Basico,FitPro Camacari,2025-12-04,27
+4846,Fabio Almeida Almeida,Plus,FitPro Imbui,2025-11-25,36
+4849,Igor Souza Moura,Basico,FitPro Lauro Centro,2025-12-08,23
+4852,Beatriz Lima Lima,Universitario,FitPro Paralela,2025-12-08,23
+4862,William Silva Rocha,Anual Basico,FitPro Stiep,2025-11-27,34
+4897,Daniela Dias Araujo,Anual Basico,FitPro Feira Centro,2025-10-14,78
+4900,Daniela Lima Lima,Basico,FitPro Camacari,2025-11-27,34
+4902,Renato Cardoso Teixeira,Anual Basico,FitPro Feira Centro,2025-09-28,94
+4904,Helena Moreira Rodrigues,Universitario,FitPro Imbui,2025-12-03,28
+4915,Heitor Santos Gomes,Anual Basico,FitPro Brotas,2025-11-29,32
+4920,Samuel Dias Moreira,Basico,FitPro Lauro Centro,2025-11-24,37
+4929,Natalia Batista Teixeira,Black,FitPro Imbui,2025-11-24,37
+4932,Helena Cardoso Pereira,Basico,FitPro Feira Centro,2025-12-08,23
+4938,Yasmin Freitas Rodrigues,Black,FitPro Feira Centro,2025-11-09,52
+4948,Otavio Pereira Ribeiro,Basico,FitPro Vilas,2025-12-09,22
+4949,Karina Batista Almeida,Plus,FitPro Feira Centro,2025-10-11,81
+4950,Enzo Souza Vieira,Plus,FitPro Imbui,2025-10-28,64
+4981,Arthur Souza Teixeira,Universitario,FitPro Stiep,2025-10-31,61
+4990,João Moura Pereira,Black,FitPro Stiep,2025-11-28,33
+5011,Larissa Lima Rodrigues,Anual Basico,FitPro Lauro Centro,,
+5018,Helena Freitas Rodrigues,Basico,FitPro Lauro Centro,2025-11-30,31
+5024,Eduarda Araujo Pereira,Plus,FitPro Pituba,,
+5027,Sofia Cardoso Cardoso,Plus,FitPro Feira Centro,2025-11-25,36
+5044,Valentina Silva Souza,Plus,FitPro Pituba,2025-11-13,48
+5048,Tatiane Monteiro Gomes,Basico,FitPro Paralela,2025-11-12,49
+5082,Karina Costa Rocha,Basico,FitPro Paralela,2025-11-25,36
+5091,Olivia Monteiro Gomes,Basico,FitPro Barra,2025-10-07,85
+5115,Isabela Lima Batista,Plus,FitPro Itaigara,2025-11-20,41
+5120,Carla Barbosa Araujo,Basico,FitPro Paralela,2025-09-01,121
+5126,Gabriela Silva Rocha,Plus,FitPro Paralela,2025-12-05,26
+5131,Vinicius Araujo Gomes,Basico,FitPro Stiep,2025-11-11,50
+5136,Nicolas Pinto Moura,Basico,FitPro Vilas,2025-11-21,40
+5139,Enzo Ramos Dias,Plus,FitPro Lauro Centro,2025-12-09,22
+5152,Natalia Silva Moreira,Basico,FitPro Feira Centro,2025-11-17,44
+5162,Ana Dias Moura,Basico,FitPro Vilas,2025-12-07,24
+5164,Valentina Lima Nascimento,Basico,FitPro Imbui,2025-11-30,31
+5167,Leonardo Pereira Ramos,Basico,FitPro Brotas,2025-11-09,52
+5175,Samuel Moura Dias,Basico,FitPro Graca,2025-12-08,23
+5184,Daniela Costa Rodrigues,Basico,FitPro Imbui,2025-09-03,119
+5190,Igor Freitas Almeida,Black,FitPro Brotas,2025-08-17,136
+5196,Karina Silva Pinto,Basico,FitPro Itaigara,2025-10-24,68
+5219,Daniela Rodrigues Souza,Universitario,FitPro Camacari,2025-11-28,33
+5244,Karina Costa Lima,Plus,FitPro Imbui,2025-11-22,39
+5249,Felipe Teixeira Moreira,Basico,FitPro Stiep,2025-11-27,34
+5257,Otavio Vieira Rocha,Plus,FitPro Pituba,2025-12-01,30
+5266,Nicolas Ribeiro Pinto,Black,FitPro Graca,2025-11-21,40
+5283,Alice Dias Silva,Plus,FitPro Itaigara,2025-12-09,22
+5325,Gustavo Oliveira Dias,Plus,FitPro Stiep,2025-07-27,157
+5326,Bernardo Barbosa Ramos,Basico,FitPro Camacari,2025-11-30,31
+5328,Larissa Nascimento Almeida,Plus,FitPro Feira Centro,2025-11-23,38
+5332,Ana Ramos Cardoso,Black,FitPro Feira Centro,2025-12-05,26
+5343,Matheus Barbosa Araujo,Anual Basico,FitPro Lauro Centro,2025-11-04,57
+5354,Daniela Nascimento Santos,Basico,FitPro Pituba,2025-11-20,41
+5380,Leonardo Ramos Rodrigues,Plus,FitPro Graca,2025-11-29,32
+5404,Juliana Melo Silva,Plus,FitPro Feira Centro,2025-11-05,56
+5415,Daniela Freitas Monteiro,Universitario,FitPro Pituba,2025-12-08,23
+5438,William Vieira Nascimento,Plus,FitPro Itaigara,2025-11-05,56
+5444,Nicolas Teixeira Monteiro,Black,FitPro Lauro Centro,2025-12-02,29
+5474,Olivia Rodrigues Gomes,Universitario,FitPro Camacari,2025-12-03,28
+5481,Olivia Silva Vieira,Plus,FitPro Stiep,2025-10-23,69
+5483,Bruno Oliveira Melo,Black,FitPro Brotas,2025-12-08,23
+5486,Daniela Monteiro Oliveira,Universitario,FitPro Camacari,2025-10-31,61
+5500,Isabela Silva Gomes,Black,FitPro Brotas,2025-11-05,56
+5510,Renato Souza Araujo,Basico,FitPro Camacari,2025-12-08,23
+5529,Alice Silva Souza,Basico,FitPro Paralela,,
+5537,Enzo Monteiro Souza,Black,FitPro Itaigara,2025-12-02,29
+5556,Leonardo Rodrigues Dias,Basico,FitPro Imbui,2025-12-07,24
+5560,Beatriz Araujo Lima,Plus,FitPro Pituba,2025-11-14,47
+5566,Bernardo Melo Oliveira,Anual Basico,FitPro Paralela,2025-12-04,27
+5568,Paulo Santos Cardoso,Anual Basico,FitPro Graca,2025-12-08,23
+5573,Alice Vieira Gomes,Anual Basico,FitPro Pituba,2025-12-06,25
+5588,Karina Martins Dias,Black,FitPro Stiep,2025-11-11,50
+5592,Alice Pereira Vieira,Plus,FitPro Vilas,2025-12-08,23
+5597,Tatiane Ramos Ribeiro,Plus,FitPro Itaigara,2025-10-24,68
+5601,Sofia Moreira Costa,Plus,FitPro Vilas,2025-09-18,104
+5606,Tatiane Melo Ribeiro,Basico,FitPro Stiep,2025-12-09,22
+5620,Yasmin Batista Monteiro,Basico,FitPro Stiep,2025-11-25,36
+5631,João Batista Lima,Anual Basico,FitPro Pituba,2025-11-20,41
+5642,Elisa Carvalho Vieira,Basico,FitPro Barra,2025-07-21,163
+5670,Leonardo Moura Moreira,Universitario,FitPro Itaigara,2025-12-09,22
+5686,Hugo Araujo Batista,Basico,FitPro Lauro Centro,2025-12-06,25
+5695,Sofia Santos Carvalho,Plus,FitPro Brotas,2025-11-24,37
+5703,Bruno Araujo Santos,Plus,FitPro Vilas,2025-08-11,142
+5712,Gustavo Barbosa Oliveira,Plus,FitPro Camacari,,
+5721,Valentina Costa Costa,Black,FitPro Barra,2025-11-30,31
+5729,Daniela Oliveira Nascimento,Universitario,FitPro Vilas,2025-12-06,25
+5740,Bruno Martins Freitas,Anual Basico,FitPro Barra,2025-12-02,29
+5760,Karina Ribeiro Costa,Plus,FitPro Lauro Centro,2025-12-05,26
+5762,Olivia Freitas Cardoso,Basico,FitPro Pituba,2025-11-30,31
+5763,Beatriz Batista Vieira,Plus,FitPro Stiep,2025-09-29,93
+5798,Diego Costa Vieira,Black,FitPro Barra,2025-11-28,33
+5802,Juliana Moura Dias,Anual Basico,FitPro Graca,2025-11-27,34
+5808,Valentina Silva Souza,Black,FitPro Stiep,2025-11-14,47
+5809,Enzo Araujo Mendes,Black,FitPro Imbui,2025-11-17,44
+5816,Fabio Costa Moreira,Plus,FitPro Brotas,2025-11-25,36
+5817,Fernanda Carvalho Barbosa,Basico,FitPro Vilas,2025-09-27,95
+5827,Eduarda Pinto Mendes,Anual Basico,FitPro Brotas,2025-11-22,39
+5836,Heitor Moreira Barbosa,Anual Basico,FitPro Feira Centro,2025-11-01,60
+5886,Renato Ramos Silva,Basico,FitPro Graca,2025-12-05,26
+5891,Patricia Santos Araujo,Basico,FitPro Stiep,2025-09-12,110
+5897,Fernanda Pereira Araujo,Plus,FitPro Stiep,2025-12-06,25
+5904,Renato Rocha Costa,Plus,FitPro Stiep,2025-07-25,159
+5905,Karina Gomes Santos,Universitario,FitPro Lauro Centro,,
+5909,William Souza Oliveira,Basico,FitPro Camacari,2025-11-16,45
+5914,Daniela Mendes Batista,Plus,FitPro Camacari,2025-11-23,38
+5931,Enzo Almeida Martins,Anual Basico,FitPro Vilas,2025-12-04,27
+5958,Daniela Rodrigues Almeida,Plus,FitPro Vilas,2025-12-01,30
+5981,Eduarda Souza Carvalho,Universitario,FitPro Lauro Centro,2025-11-29,32
+5985,Fernanda Teixeira Teixeira,Plus,FitPro Feira Centro,2025-12-04,27
+5995,Valentina Ramos Almeida,Basico,FitPro Graca,2025-12-03,28
+6002,Matheus Nascimento Araujo,Universitario,FitPro Brotas,2025-11-10,51
+6014,Bernardo Barbosa Freitas,Basico,FitPro Vilas,2025-11-26,35
+6031,Alice Rocha Monteiro,Plus,FitPro Pituba,2025-11-05,56
+6035,Paulo Batista Ramos,Plus,FitPro Brotas,2025-11-05,56
+6046,Gustavo Freitas Vieira,Black,FitPro Barra,2025-11-21,40
+6050,Davi Moura Freitas,Anual Basico,FitPro Camacari,2025-12-03,28
+6052,Lucas Almeida Batista,Universitario,FitPro Graca,2025-11-17,44
+6057,Caio Dias Silva,Plus,FitPro Pituba,2025-12-07,24
+6078,Bernardo Freitas Freitas,Basico,FitPro Barra,2025-10-29,63
+6093,Isabela Rocha Ramos,Black,FitPro Graca,2025-10-05,87
+6102,Ana Moreira Souza,Anual Basico,FitPro Brotas,2025-12-07,24
+6106,Davi Freitas Monteiro,Plus,FitPro Feira Centro,2025-09-18,104
+6110,Natalia Barbosa Lima,Basico,FitPro Graca,2025-12-05,26
+6113,Larissa Oliveira Costa,Basico,FitPro Vilas,2025-12-07,24
+6123,Fernanda Gomes Gomes,Basico,FitPro Graca,2025-11-27,34
+6125,Otavio Moura Freitas,Anual Basico,FitPro Imbui,2025-07-19,165
+6143,Valentina Monteiro Moura,Basico,FitPro Graca,2025-11-17,44
+6149,Carla Barbosa Barbosa,Basico,FitPro Vilas,2025-12-07,24
+6179,Giovana Vieira Teixeira,Anual Basico,FitPro Pituba,2025-12-04,27
+6181,Arthur Moura Araujo,Plus,FitPro Itaigara,2025-11-05,56
+6195,Larissa Freitas Barbosa,Plus,FitPro Feira Centro,2025-12-09,22
+6202,Otavio Silva Pereira,Plus,FitPro Vilas,2025-12-07,24
+6206,Patricia Freitas Ramos,Basico,FitPro Lauro Centro,2025-12-08,23
+6241,Bernardo Souza Nascimento,Plus,FitPro Itaigara,,
+6253,Cecilia Melo Oliveira,Basico,FitPro Stiep,2025-12-04,27
+6267,Heitor Melo Carvalho,Plus,FitPro Brotas,2025-12-07,24
+6283,Isabela Rodrigues Almeida,Basico,FitPro Vilas,2025-11-22,39
+6292,Carla Pereira Melo,Basico,FitPro Camacari,2025-11-19,42
+6308,Renato Gomes Teixeira,Basico,FitPro Itaigara,2025-12-07,24
+6314,Beatriz Lima Batista,Plus,FitPro Feira Centro,2025-12-04,27
+6332,Fabio Moreira Araujo,Basico,FitPro Feira Centro,2025-11-14,47
+6333,Alice Rocha Lima,Basico,FitPro Feira Centro,2025-10-27,65
+6341,Nicolas Silva Araujo,Anual Basico,FitPro Brotas,2025-12-01,30
+6342,Carla Costa Mendes,Anual Basico,FitPro Graca,2025-12-07,24
+6353,Fernanda Rodrigues Souza,Plus,FitPro Camacari,2025-12-06,25
+6354,Mariana Oliveira Gomes,Anual Basico,FitPro Vilas,2025-10-22,70
+6362,Rafaela Cardoso Silva,Black,FitPro Brotas,2025-11-08,53
+6375,Diego Batista Nascimento,Basico,FitPro Itaigara,2025-09-22,100
+6378,Valentina Silva Batista,Anual Basico,FitPro Stiep,2025-11-26,35
+6398,Fabio Nascimento Martins,Black,FitPro Imbui,2025-12-06,25
+6405,Isabela Barbosa Ribeiro,Universitario,FitPro Imbui,2025-12-08,23
+6409,Alice Rodrigues Ramos,Basico,FitPro Paralela,2025-12-07,24
+6412,Beatriz Rodrigues Souza,Plus,FitPro Camacari,2025-10-03,89
+6424,Otavio Silva Rodrigues,Basico,FitPro Brotas,2025-11-14,47
+6427,Renato Mendes Martins,Basico,FitPro Paralela,2025-11-15,46
+6433,Olivia Freitas Moura,Universitario,FitPro Vilas,2025-12-07,24
+6451,Thiago Moura Nascimento,Plus,FitPro Stiep,2025-11-15,46
+6453,Lucas Almeida Pereira,Plus,FitPro Stiep,2025-11-04,57
+6459,Hugo Dias Almeida,Plus,FitPro Stiep,2025-11-16,45
+6474,Eduarda Pinto Pereira,Anual Basico,FitPro Itaigara,2025-11-05,56
+6484,Samuel Nascimento Rodrigues,Plus,FitPro Itaigara,2025-12-09,22
+6486,Larissa Batista Ramos,Plus,FitPro Feira Centro,2025-12-07,24
+6508,Caio Pinto Barbosa,Anual Basico,FitPro Stiep,2025-11-18,43
+6517,Diego Nascimento Rodrigues,Black,FitPro Itaigara,2025-12-08,23
+6524,Bruno Vieira Lima,Plus,FitPro Barra,2025-12-01,30
+6532,Olivia Teixeira Silva,Basico,FitPro Imbui,2025-12-06,25
+6533,Sofia Souza Mendes,Plus,FitPro Camacari,2025-12-01,30
+6535,Patricia Santos Moura,Plus,FitPro Pituba,2025-08-06,147
+6544,Davi Oliveira Teixeira,Basico,FitPro Feira Centro,2025-12-05,26
+6547,Olivia Teixeira Monteiro,Basico,FitPro Graca,2025-11-24,37
+6555,Thiago Silva Ramos,Black,FitPro Brotas,2025-09-11,111
+6566,Beatriz Lima Santos,Universitario,FitPro Imbui,2025-11-05,56
+6569,Samuel Freitas Pereira,Plus,FitPro Paralela,2025-10-26,66
+6600,Giovana Lima Pinto,Universitario,FitPro Graca,2025-07-22,162
+6603,Beatriz Araujo Carvalho,Basico,FitPro Brotas,2025-10-09,83
+6605,Alice Freitas Costa,Basico,FitPro Camacari,2025-12-07,24
+6610,Samuel Monteiro Freitas,Basico,FitPro Stiep,,
+6619,Otavio Pinto Cardoso,Anual Basico,FitPro Itaigara,2025-12-05,26
+6624,Fernanda Ramos Monteiro,Plus,FitPro Camacari,2025-11-18,43
+6632,Gabriela Rocha Batista,Basico,FitPro Imbui,,
+6639,Fabio Ribeiro Silva,Plus,FitPro Lauro Centro,,
+6642,Eduarda Mendes Vieira,Basico,FitPro Stiep,2025-12-06,25
+6645,Vinicius Lima Dias,Basico,FitPro Paralela,2025-12-01,30
+6651,Fabio Moura Dias,Basico,FitPro Brotas,2025-11-30,31
+6661,Karina Moura Ribeiro,Basico,FitPro Lauro Centro,2025-11-21,40
+6663,Elisa Rocha Gomes,Black,FitPro Lauro Centro,2025-11-14,47
+6682,Renato Martins Monteiro,Basico,FitPro Itaigara,2025-12-06,25
+6689,Fabio Melo Dias,Basico,FitPro Itaigara,2025-11-21,40
+6694,Mariana Batista Lima,Basico,FitPro Imbui,2025-11-20,41
+6699,Tatiane Rodrigues Mendes,Plus,FitPro Vilas,2025-12-09,22
+6709,Davi Oliveira Nascimento,Universitario,FitPro Imbui,2025-09-17,105
+6715,Diego Teixeira Gomes,Plus,FitPro Camacari,2025-11-30,31
+6716,Vinicius Pinto Rocha,Universitario,FitPro Imbui,2025-11-22,39
+6727,Fabio Cardoso Almeida,Black,FitPro Brotas,2025-11-28,33
+6728,Natalia Nascimento Teixeira,Basico,FitPro Pituba,2025-11-05,56
+6752,Fernanda Dias Pinto,Universitario,FitPro Paralela,2025-11-07,54
+6769,Fernanda Pereira Martins,Anual Basico,FitPro Feira Centro,2025-11-20,41
+6780,Sofia Rodrigues Cardoso,Basico,FitPro Imbui,2025-12-05,26
+6811,Gustavo Monteiro Monteiro,Basico,FitPro Feira Centro,2025-12-08,23
+6815,Eduarda Rodrigues Araujo,Anual Basico,FitPro Camacari,2025-11-27,34
+6826,Vinicius Teixeira Ramos,Anual Basico,FitPro Feira Centro,2025-10-29,63
+6837,Isabela Souza Martins,Black,FitPro Paralela,2025-11-26,35
+6845,Fabio Barbosa Martins,Basico,FitPro Paralela,2025-12-09,22
+6858,Olivia Ribeiro Rocha,Plus,FitPro Graca,2025-12-04,27
+6865,Gabriela Cardoso Santos,Basico,FitPro Camacari,2025-11-27,34
+6880,Renato Ribeiro Pinto,Basico,FitPro Brotas,2025-12-04,27
+6901,Karina Carvalho Dias,Anual Basico,FitPro Pituba,2025-11-27,34
+6905,Diego Araujo Ribeiro,Universitario,FitPro Graca,2025-12-01,30
+6914,João Rodrigues Vieira,Universitario,FitPro Pituba,2025-12-04,27
+6923,Juliana Ribeiro Vieira,Plus,FitPro Pituba,2025-10-07,85
+6929,Rafaela Almeida Nascimento,Basico,FitPro Camacari,2025-12-04,27
+6965,Igor Silva Santos,Plus,FitPro Imbui,2025-11-01,60
+6980,Lucas Freitas Pinto,Universitario,FitPro Camacari,2025-11-23,38
+6997,Fabio Rodrigues Costa,Plus,FitPro Lauro Centro,2025-11-16,45
+7007,Gustavo Oliveira Dias,Plus,FitPro Vilas,2025-12-09,22
+7011,Vinicius Rocha Pereira,Basico,FitPro Feira Centro,2025-11-25,36
+7018,Nicolas Ramos Rodrigues,Anual Basico,FitPro Lauro Centro,2025-07-21,163
+7022,Eduarda Cardoso Moura,Basico,FitPro Brotas,2025-12-05,26
+7030,Gabriela Mendes Barbosa,Anual Basico,FitPro Graca,2025-11-24,37
+7038,Matheus Souza Batista,Basico,FitPro Paralela,2025-11-29,32
+7048,Heitor Ramos Vieira,Basico,FitPro Imbui,2025-12-05,26
+7055,Vinicius Santos Santos,Basico,FitPro Pituba,2025-10-08,84
+7056,Renato Martins Pinto,Plus,FitPro Lauro Centro,2025-12-07,24
+7060,Eduarda Ramos Melo,Universitario,FitPro Stiep,2025-11-29,32
+7074,Natalia Almeida Ribeiro,Basico,FitPro Pituba,2025-12-07,24
+7082,Alice Lima Moura,Anual Basico,FitPro Barra,2025-11-30,31
+7088,Arthur Monteiro Moura,Anual Basico,FitPro Barra,2025-10-15,77
+7097,Renato Lima Dias,Basico,FitPro Paralela,2025-11-24,37
+7142,Diego Ramos Teixeira,Universitario,FitPro Vilas,2025-12-06,25
+7151,Davi Moreira Carvalho,Plus,FitPro Barra,2025-12-06,25
+7175,Paulo Rodrigues Almeida,Basico,FitPro Graca,2025-12-03,28
+7177,Davi Lima Pereira,Black,FitPro Brotas,2025-12-07,24
+7186,Otavio Rodrigues Ribeiro,Basico,FitPro Feira Centro,2025-12-05,26
+7189,Gustavo Vieira Vieira,Anual Basico,FitPro Camacari,2025-12-05,26
+7198,Enzo Silva Oliveira,Basico,FitPro Brotas,2025-11-12,49
+7207,Paulo Santos Araujo,Black,FitPro Graca,2025-11-07,54
+7241,Daniela Costa Oliveira,Black,FitPro Paralela,2025-12-07,24
+7244,Giovana Almeida Araujo,Black,FitPro Vilas,2025-12-04,27
+7259,William Silva Barbosa,Plus,FitPro Barra,2025-11-11,50
+7261,Davi Cardoso Vieira,Basico,FitPro Itaigara,2025-11-16,45
+7270,Vinicius Barbosa Moura,Basico,FitPro Barra,2025-11-25,36
+7284,Heitor Barbosa Moura,Black,FitPro Pituba,2025-11-26,35
+7295,Enzo Nascimento Rodrigues,Plus,FitPro Lauro Centro,2025-11-15,46
+7303,Otavio Almeida Moreira,Black,FitPro Feira Centro,2025-11-25,36
+7304,Natalia Ribeiro Pereira,Black,FitPro Brotas,2025-11-13,48
+7308,Mariana Pinto Ribeiro,Anual Basico,FitPro Camacari,2025-06-10,204
+7311,Bruno Dias Martins,Basico,FitPro Vilas,2025-11-30,31
+7313,Juliana Souza Freitas,Anual Basico,FitPro Feira Centro,2025-12-09,22
+7314,Bernardo Ribeiro Moura,Basico,FitPro Vilas,2025-10-10,82
+7318,Igor Pinto Rocha,Universitario,FitPro Brotas,2025-11-27,34
+7334,Alice Moura Pereira,Plus,FitPro Brotas,2025-09-30,92
+7343,Valentina Silva Mendes,Universitario,FitPro Imbui,2025-12-07,24
+7351,Karina Gomes Rocha,Basico,FitPro Pituba,,
+7352,Bernardo Barbosa Santos,Black,FitPro Pituba,2025-12-07,24
+7353,Patricia Dias Mendes,Anual Basico,FitPro Feira Centro,2025-11-01,60
+7366,Natalia Vieira Moura,Basico,FitPro Camacari,2025-12-07,24
+7368,Gustavo Silva Costa,Basico,FitPro Pituba,2025-10-10,82
+7372,Patricia Santos Santos,Basico,FitPro Brotas,2025-11-26,35
+7392,Valentina Ribeiro Pinto,Anual Basico,FitPro Pituba,2025-11-24,37
+7404,João Barbosa Silva,Plus,FitPro Brotas,2025-12-06,25
+7408,Nicolas Silva Dias,Basico,FitPro Stiep,2025-11-03,58
+7419,Yasmin Pinto Silva,Plus,FitPro Brotas,2025-12-07,24
+7420,Fabio Teixeira Monteiro,Basico,FitPro Pituba,2025-12-08,23
+7423,João Monteiro Ramos,Basico,FitPro Itaigara,2025-11-30,31
+7428,Juliana Monteiro Pereira,Basico,FitPro Vilas,2025-12-07,24
+7439,Lucas Oliveira Lima,Universitario,FitPro Pituba,2025-12-03,28
+7444,Daniela Ribeiro Moreira,Universitario,FitPro Paralela,2025-10-30,62
+7451,Vinicius Rodrigues Dias,Universitario,FitPro Brotas,2025-12-07,24
+7455,Karina Rodrigues Martins,Basico,FitPro Barra,2025-11-09,52
+7467,Cecilia Rocha Barbosa,Plus,FitPro Lauro Centro,2025-11-27,34
+7475,Larissa Lima Nascimento,Plus,FitPro Itaigara,2025-12-02,29
+7481,Natalia Pinto Monteiro,Universitario,FitPro Camacari,2025-11-15,46
+7491,Yasmin Rocha Araujo,Plus,FitPro Graca,2025-11-22,39
+7511,Diego Gomes Almeida,Black,FitPro Brotas,2025-12-08,23
+7512,Leonardo Rocha Oliveira,Plus,FitPro Vilas,2025-10-16,76
+7516,Alice Rodrigues Souza,Basico,FitPro Camacari,2025-12-08,23
+7543,Juliana Almeida Lima,Anual Basico,FitPro Pituba,2025-11-10,51
+7557,Bernardo Souza Araujo,Anual Basico,FitPro Vilas,2025-12-07,24
+7579,Karina Carvalho Freitas,Basico,FitPro Feira Centro,2025-12-07,24
+7585,Mariana Pereira Dias,Black,FitPro Graca,2025-12-06,25
+7586,Gustavo Batista Monteiro,Basico,FitPro Graca,2025-11-12,49
+7608,Davi Freitas Rodrigues,Basico,FitPro Pituba,2025-11-13,48
+7622,Renato Santos Araujo,Anual Basico,FitPro Itaigara,2025-12-02,29
+7628,Isabela Oliveira Nascimento,Plus,FitPro Vilas,2025-12-07,24
+7656,Valentina Vieira Martins,Basico,FitPro Vilas,2025-11-28,33
+7665,Helena Monteiro Melo,Basico,FitPro Itaigara,2025-11-21,40
+7678,Larissa Oliveira Rodrigues,Basico,FitPro Paralela,2025-12-04,27
+7684,Rafaela Teixeira Oliveira,Black,FitPro Vilas,2025-05-17,228
+7711,Vinicius Santos Rocha,Anual Basico,FitPro Paralela,2025-09-28,94
+7726,Thiago Melo Gomes,Plus,FitPro Feira Centro,2025-10-17,75
+7728,Cecilia Nascimento Dias,Anual Basico,FitPro Vilas,2025-12-09,22
+7734,Isabela Vieira Barbosa,Basico,FitPro Feira Centro,2025-08-17,136
+7754,Cecilia Ramos Almeida,Basico,FitPro Graca,2025-12-06,25
+7793,Juliana Monteiro Freitas,Plus,FitPro Paralela,2025-11-30,31
+7797,Olivia Santos Rodrigues,Basico,FitPro Paralela,2025-11-28,33
+7803,Gustavo Costa Pinto,Plus,FitPro Imbui,2025-11-22,39
+7817,Otavio Martins Ramos,Plus,FitPro Camacari,2025-12-08,23
+7838,Otavio Lima Barbosa,Basico,FitPro Graca,2025-12-09,22
+7849,Rafaela Martins Pereira,Plus,FitPro Stiep,2025-12-07,24
+7880,Vinicius Monteiro Pereira,Anual Basico,FitPro Graca,2025-12-07,24
+7884,Rafaela Gomes Melo,Basico,FitPro Feira Centro,2025-11-22,39
+7885,Bernardo Araujo Monteiro,Basico,FitPro Feira Centro,2025-11-04,57
+7888,Valentina Moura Dias,Plus,FitPro Itaigara,2025-10-05,87
+7901,Lucas Teixeira Mendes,Black,FitPro Barra,2025-11-07,54
+7905,Paulo Moreira Ribeiro,Plus,FitPro Brotas,2025-12-03,28
+7927,Fernanda Carvalho Araujo,Plus,FitPro Camacari,2025-12-08,23
+7928,Renato Araujo Martins,Universitario,FitPro Camacari,2025-12-07,24
+7937,Thiago Mendes Gomes,Plus,FitPro Imbui,2025-10-16,76
+7941,Thiago Moreira Ribeiro,Plus,FitPro Barra,2025-11-29,32
+7943,Davi Araujo Melo,Basico,FitPro Lauro Centro,2025-11-25,36
+7949,Tatiane Dias Almeida,Black,FitPro Vilas,2025-11-24,37
+7985,Felipe Pereira Oliveira,Plus,FitPro Itaigara,2025-11-22,39
+7990,Cecilia Teixeira Gomes,Basico,FitPro Pituba,2025-11-09,52
+7999,Caio Souza Freitas,Black,FitPro Brotas,2025-09-26,96
+8014,Helena Santos Monteiro,Plus,FitPro Graca,2025-11-28,33
+8022,Bernardo Rocha Moura,Basico,FitPro Brotas,2025-08-17,136
+8025,Thiago Monteiro Moreira,Anual Basico,FitPro Feira Centro,2025-11-03,58
+8027,Helena Dias Mendes,Plus,FitPro Paralela,2025-12-09,22
+8064,Bernardo Melo Carvalho,Black,FitPro Brotas,2025-11-28,33
+8100,Alice Ribeiro Costa,Universitario,FitPro Feira Centro,2025-12-02,29
+8103,Gustavo Moura Rocha,Basico,FitPro Feira Centro,2025-11-06,55
+8111,Samuel Araujo Souza,Anual Basico,FitPro Camacari,2025-12-09,22
+8145,Arthur Nascimento Pereira,Anual Basico,FitPro Lauro Centro,2025-11-20,41
+8146,Alice Ramos Ribeiro,Basico,FitPro Paralela,2025-12-07,24
+8161,Enzo Melo Ribeiro,Plus,FitPro Graca,2025-11-24,37
+8186,Eduarda Teixeira Moreira,Basico,FitPro Itaigara,2025-10-21,71
+8188,Igor Dias Rocha,Basico,FitPro Pituba,2025-11-29,32
+8191,Alice Freitas Teixeira,Plus,FitPro Stiep,2025-12-02,29
+8195,Alice Freitas Lima,Basico,FitPro Paralela,2025-12-05,26
+8197,Ana Nascimento Moura,Anual Basico,FitPro Barra,2025-10-07,85
+8211,Cecilia Silva Moreira,Black,FitPro Paralela,2025-11-19,42
+8216,Davi Costa Ramos,Basico,FitPro Paralela,2025-12-09,22
+8238,Natalia Barbosa Mendes,Anual Basico,FitPro Brotas,2025-11-21,40
+8243,Leonardo Batista Monteiro,Basico,FitPro Vilas,2025-12-01,30
+8264,Valentina Moura Araujo,Basico,FitPro Imbui,2025-11-30,31
+8281,Heitor Cardoso Oliveira,Basico,FitPro Lauro Centro,2025-11-05,56
+8289,Gustavo Lima Rodrigues,Anual Basico,FitPro Vilas,2025-12-05,26
+8295,Leonardo Ramos Melo,Basico,FitPro Paralela,2025-12-08,23
+8377,Sofia Almeida Araujo,Black,FitPro Graca,2025-11-01,60
+8380,Eduarda Cardoso Pinto,Anual Basico,FitPro Camacari,2025-12-09,22
+8381,Otavio Dias Teixeira,Plus,FitPro Paralela,2025-12-02,29
+8384,Diego Moura Silva,Basico,FitPro Graca,2025-11-10,51
+8385,Giovana Rodrigues Silva,Universitario,FitPro Paralela,2025-11-08,53
+8407,Paulo Martins Barbosa,Plus,FitPro Barra,2025-11-29,32
+8422,Fernanda Lima Monteiro,Plus,FitPro Lauro Centro,2025-08-14,139
+8434,Diego Carvalho Cardoso,Black,FitPro Paralela,2025-05-29,216
+8474,Leonardo Vieira Gomes,Basico,FitPro Graca,2025-11-24,37
+8491,William Souza Rodrigues,Universitario,FitPro Feira Centro,2025-12-07,24
+8500,Giovana Nascimento Souza,Plus,FitPro Camacari,2025-12-09,22
+8503,Fernanda Monteiro Martins,Universitario,FitPro Paralela,2025-12-06,25
+8511,Fabio Araujo Ramos,Basico,FitPro Paralela,2025-12-01,30
+8532,Vinicius Santos Cardoso,Plus,FitPro Brotas,2025-11-27,34
+8546,William Monteiro Dias,Plus,FitPro Imbui,2025-12-06,25
+8548,Alice Carvalho Costa,Plus,FitPro Paralela,2025-12-01,30
+8550,Cecilia Santos Pereira,Basico,FitPro Brotas,2025-11-13,48
+8560,Mariana Melo Santos,Plus,FitPro Barra,2025-12-07,24
+8569,Ana Batista Vieira,Black,FitPro Camacari,2025-10-19,73
+8570,Vinicius Lima Carvalho,Universitario,FitPro Paralela,2025-10-24,68
+8574,Otavio Gomes Santos,Basico,FitPro Camacari,2025-11-28,33
+8603,Bruno Santos Rodrigues,Plus,FitPro Vilas,2025-11-29,32
+8611,Natalia Gomes Dias,Anual Basico,FitPro Vilas,2025-11-27,34
+8624,Elisa Freitas Freitas,Anual Basico,FitPro Feira Centro,2025-09-18,104
+8631,Thiago Martins Ramos,Basico,FitPro Pituba,2025-12-09,22
+8636,Caio Melo Pinto,Basico,FitPro Vilas,2025-12-09,22
+8648,Eduarda Moura Freitas,Basico,FitPro Brotas,2025-10-22,70
+8664,Otavio Vieira Lima,Black,FitPro Itaigara,2025-10-30,62
+8683,Cecilia Moreira Ramos,Universitario,FitPro Itaigara,2025-12-09,22
+8685,Felipe Carvalho Melo,Plus,FitPro Imbui,2025-12-07,24
+8686,Caio Vieira Oliveira,Universitario,FitPro Brotas,2025-11-18,43
+8701,Sofia Pinto Melo,Plus,FitPro Itaigara,2025-12-06,25
+8710,Davi Santos Martins,Basico,FitPro Feira Centro,2025-12-07,24
+8735,Thiago Santos Dias,Basico,FitPro Pituba,2025-11-29,32
+8770,Igor Vieira Batista,Plus,FitPro Feira Centro,2025-12-06,25
+8773,Juliana Teixeira Moreira,Plus,FitPro Pituba,2025-11-21,40
+8780,Natalia Teixeira Santos,Plus,FitPro Camacari,2025-11-14,47
+8790,Felipe Ribeiro Almeida,Anual Basico,FitPro Lauro Centro,2025-12-08,23
+8817,Beatriz Souza Mendes,Anual Basico,FitPro Itaigara,2025-10-31,61
+8821,Juliana Costa Souza,Basico,FitPro Stiep,,
+8830,Larissa Pinto Oliveira,Plus,FitPro Stiep,2025-11-22,39
+8832,Valentina Moreira Moura,Basico,FitPro Lauro Centro,2025-11-28,33
+8841,Renato Pinto Nascimento,Basico,FitPro Brotas,2025-11-26,35
+8846,Bernardo Santos Costa,Black,FitPro Barra,2025-11-29,32
+8857,João Teixeira Rodrigues,Universitario,FitPro Barra,2025-12-09,22
+8859,Yasmin Lima Dias,Basico,FitPro Camacari,2025-11-25,36
+8862,Matheus Rocha Cardoso,Universitario,FitPro Feira Centro,2025-11-23,38
+8866,Alice Vieira Silva,Universitario,FitPro Vilas,2025-12-03,28
+8881,Alice Monteiro Silva,Universitario,FitPro Stiep,2025-10-14,78
+8891,Davi Freitas Oliveira,Black,FitPro Graca,2025-12-04,27
+8898,Leonardo Teixeira Ramos,Anual Basico,FitPro Lauro Centro,2025-11-15,46
+8914,Carla Barbosa Cardoso,Basico,FitPro Itaigara,2025-10-12,80
+8952,Yasmin Souza Vieira,Basico,FitPro Imbui,2025-11-30,31
+8953,Arthur Barbosa Martins,Plus,FitPro Lauro Centro,2025-12-09,22
+8983,Alice Ribeiro Martins,Basico,FitPro Barra,2025-12-07,24
+8988,Renato Araujo Pinto,Plus,FitPro Brotas,2025-11-04,57
+8990,Yasmin Nascimento Barbosa,Basico,FitPro Lauro Centro,2025-12-03,28
+9024,Olivia Costa Martins,Basico,FitPro Itaigara,,
+9031,Olivia Melo Ribeiro,Plus,FitPro Stiep,2025-11-24,37
+9041,Igor Santos Gomes,Plus,FitPro Camacari,2025-11-19,42
+9083,Otavio Ribeiro Cardoso,Plus,FitPro Paralela,2025-09-11,111
+9086,Felipe Oliveira Gomes,Basico,FitPro Itaigara,2025-11-29,32
+9109,Paulo Monteiro Souza,Basico,FitPro Imbui,2025-11-22,39
+9128,Helena Moreira Ramos,Plus,FitPro Barra,2025-11-03,58
+9139,Igor Carvalho Ramos,Basico,FitPro Graca,2025-11-13,48
+9143,Elisa Araujo Rocha,Anual Basico,FitPro Barra,2025-11-26,35
+9146,Diego Almeida Souza,Basico,FitPro Graca,2025-10-17,75
+9147,Samuel Carvalho Silva,Basico,FitPro Vilas,2025-11-21,40
+9148,Nicolas Carvalho Ribeiro,Basico,FitPro Camacari,2025-11-21,40
+9167,Paulo Freitas Oliveira,Basico,FitPro Feira Centro,2025-11-11,50
+9169,Eduarda Rodrigues Freitas,Universitario,FitPro Stiep,2025-11-06,55
+9173,Otavio Pinto Pereira,Basico,FitPro Barra,2025-10-14,78
+9191,Heitor Vieira Costa,Anual Basico,FitPro Brotas,2025-12-08,23
+9197,Daniela Teixeira Pinto,Plus,FitPro Graca,2025-09-09,113
+9223,Felipe Batista Souza,Plus,FitPro Feira Centro,2025-09-23,99
+9245,Diego Lima Ribeiro,Anual Basico,FitPro Vilas,2025-12-01,30
+9252,Helena Moura Moura,Basico,FitPro Imbui,2025-12-03,28
+9254,Felipe Pinto Ramos,Plus,FitPro Itaigara,2025-12-03,28
+9256,Ana Silva Ribeiro,Universitario,FitPro Camacari,2025-11-07,54
+9259,Larissa Nascimento Araujo,Basico,FitPro Brotas,2025-12-08,23
+9262,Yasmin Barbosa Dias,Universitario,FitPro Camacari,2025-11-12,49
+9263,João Ribeiro Souza,Anual Basico,FitPro Paralela,,
+9285,Caio Teixeira Almeida,Basico,FitPro Paralela,,
+9291,Bernardo Batista Santos,Basico,FitPro Paralela,2025-12-07,24
+9296,Valentina Ramos Moreira,Universitario,FitPro Lauro Centro,2025-12-05,26
+9315,Otavio Moreira Lima,Black,FitPro Brotas,2025-12-07,24
+9321,Samuel Gomes Araujo,Plus,FitPro Pituba,2025-12-05,26
+9329,Diego Batista Pereira,Plus,FitPro Stiep,2025-12-01,30
+9333,Paulo Pereira Oliveira,Basico,FitPro Pituba,2025-11-26,35
+9344,Elisa Silva Costa,Basico,FitPro Paralela,2025-10-02,90
+9372,Larissa Melo Oliveira,Plus,FitPro Feira Centro,2025-12-03,28
+9391,Vinicius Costa Moura,Black,FitPro Vilas,2025-11-16,45
+9394,Lucas Moreira Moreira,Black,FitPro Brotas,2025-12-08,23
+9405,João Pinto Rocha,Plus,FitPro Vilas,2025-11-09,52
+9406,João Santos Moreira,Plus,FitPro Itaigara,2025-10-22,70
+9411,Larissa Oliveira Nascimento,Black,FitPro Graca,2025-11-27,34
+9415,Bernardo Moura Oliveira,Universitario,FitPro Camacari,2025-11-27,34
+9422,Yasmin Melo Martins,Anual Basico,FitPro Paralela,2025-11-24,37
+9423,Felipe Carvalho Santos,Universitario,FitPro Barra,2025-11-21,40
+9427,Rafaela Teixeira Lima,Anual Basico,FitPro Camacari,2025-08-21,132
+9437,Heitor Ribeiro Gomes,Universitario,FitPro Pituba,2025-12-06,25
+9438,Igor Ribeiro Moura,Plus,FitPro Pituba,2025-11-11,50
+9441,Caio Cardoso Melo,Anual Basico,FitPro Barra,2025-12-02,29
+9443,Lucas Almeida Freitas,Basico,FitPro Brotas,2025-12-01,30
+9448,Diego Almeida Ramos,Basico,FitPro Vilas,2025-12-09,22
+9451,Patricia Santos Dias,Black,FitPro Imbui,2025-10-26,66
+9473,Giovana Batista Martins,Basico,FitPro Pituba,2025-12-02,29
+9514,Paulo Souza Batista,Anual Basico,FitPro Graca,2025-11-09,52
+9527,Daniela Moreira Vieira,Black,FitPro Lauro Centro,2025-12-05,26
+9534,Mariana Monteiro Souza,Basico,FitPro Stiep,2025-11-18,43
+9550,Yasmin Souza Ramos,Anual Basico,FitPro Brotas,2025-12-02,29
+9567,Igor Rodrigues Souza,Basico,FitPro Barra,2025-12-01,30
+9631,Renato Lima Dias,Basico,FitPro Camacari,2025-05-22,223
+9632,Juliana Barbosa Gomes,Basico,FitPro Feira Centro,2025-12-08,23
+9635,Karina Moreira Freitas,Universitario,FitPro Barra,,
+9641,João Moura Cardoso,Plus,FitPro Stiep,2025-11-20,41
+9652,Lucas Melo Freitas,Universitario,FitPro Graca,2025-10-02,90
+9653,Yasmin Souza Vieira,Basico,FitPro Brotas,2025-12-08,23
+9658,Hugo Pinto Pereira,Black,FitPro Graca,2025-11-24,37
+9670,Bernardo Santos Batista,Universitario,FitPro Stiep,2025-10-27,65
+9673,Fabio Almeida Nascimento,Plus,FitPro Paralela,2025-12-07,24
+9676,Samuel Araujo Mendes,Plus,FitPro Feira Centro,2025-12-03,28
+9678,Daniela Cardoso Almeida,Basico,FitPro Imbui,2025-11-22,39
+9688,Rafaela Freitas Silva,Anual Basico,FitPro Pituba,2025-11-01,60
+9693,Eduarda Barbosa Pinto,Plus,FitPro Lauro Centro,2025-12-07,24
+9741,Vinicius Pinto Nascimento,Black,FitPro Imbui,2025-12-02,29
+9751,Fernanda Oliveira Rocha,Plus,FitPro Imbui,2025-12-07,24
+9755,Juliana Almeida Rodrigues,Basico,FitPro Feira Centro,2025-11-25,36
+9757,Isabela Moura Melo,Basico,FitPro Itaigara,2025-11-24,37
+9759,Caio Vieira Martins,Basico,FitPro Lauro Centro,2025-11-17,44
+9760,Mariana Martins Moura,Basico,FitPro Camacari,2025-12-06,25
+9769,Enzo Souza Batista,Plus,FitPro Pituba,2025-03-27,279
+9781,Otavio Cardoso Rocha,Black,FitPro Brotas,2025-08-17,136
+9800,Heitor Almeida Melo,Universitario,FitPro Barra,2025-09-24,98
+9806,Caio Dias Gomes,Universitario,FitPro Stiep,2025-11-28,33
+9822,Gustavo Carvalho Pereira,Anual Basico,FitPro Itaigara,2025-10-31,61
+9838,Karina Monteiro Silva,Plus,FitPro Camacari,2025-10-18,74
+9844,Giovana Rodrigues Rodrigues,Plus,FitPro Stiep,2025-10-29,63
+9846,Thiago Costa Nascimento,Anual Basico,FitPro Stiep,2025-12-09,22
+9847,Renato Silva Carvalho,Anual Basico,FitPro Imbui,2025-12-06,25
+9860,Renato Santos Ramos,Basico,FitPro Pituba,2025-11-25,36
+9867,Cecilia Souza Ribeiro,Plus,FitPro Brotas,2025-11-10,51
+9868,Daniela Costa Rocha,Black,FitPro Feira Centro,2025-11-28,33
+9869,Juliana Carvalho Costa,Anual Basico,FitPro Paralela,2025-11-08,53
+9878,Davi Moreira Costa,Plus,FitPro Paralela,2025-11-11,50
+9880,Giovana Ribeiro Carvalho,Plus,FitPro Barra,2025-11-19,42
+9886,Vinicius Melo Oliveira,Black,FitPro Imbui,2025-12-08,23
+9918,Arthur Mendes Monteiro,Basico,FitPro Brotas,2025-12-02,29
+9929,Mariana Dias Mendes,Plus,FitPro Camacari,2025-12-06,25
+9959,Lucas Rodrigues Batista,Basico,FitPro Camacari,2025-11-20,41
+9968,Cecilia Dias Melo,Plus,FitPro Graca,2025-12-08,23
+9977,Enzo Souza Rocha,Plus,FitPro Paralela,2025-12-07,24
+9978,Sofia Teixeira Gomes,Basico,FitPro Pituba,2025-11-29,32
+9993,Caio Moreira Rodrigues,Basico,FitPro Pituba,2025-10-01,91
+9995,Patricia Ribeiro Araujo,Plus,FitPro Stiep,2025-12-06,25
+10013,Cecilia Lima Melo,Plus,FitPro Barra,2025-11-10,51
+10030,Fabio Almeida Dias,Anual Basico,FitPro Lauro Centro,2025-11-23,38
+10031,Enzo Dias Dias,Basico,FitPro Itaigara,2025-10-10,82
+10057,Paulo Teixeira Souza,Basico,FitPro Barra,2025-12-05,26
+10070,Alice Pereira Batista,Basico,FitPro Paralela,2025-11-22,39
+10073,Hugo Carvalho Gomes,Black,FitPro Barra,2025-12-01,30
+10085,Leonardo Souza Moura,Basico,FitPro Pituba,2025-12-07,24
+10088,Tatiane Carvalho Carvalho,Anual Basico,FitPro Brotas,2025-12-09,22
+10118,Giovana Nascimento Barbosa,Basico,FitPro Itaigara,2025-11-29,32
+10126,Leonardo Vieira Moura,Plus,FitPro Vilas,2025-11-09,52
+10145,Caio Souza Almeida,Basico,FitPro Paralela,2025-11-15,46
+10149,Olivia Rodrigues Martins,Anual Basico,FitPro Imbui,2025-11-29,32
+10159,Daniela Lima Batista,Basico,FitPro Lauro Centro,2025-12-05,26
+10206,William Dias Araujo,Basico,FitPro Lauro Centro,2025-11-23,38
+10211,Patricia Carvalho Oliveira,Universitario,FitPro Imbui,2025-12-02,29
+10215,Alice Pinto Santos,Basico,FitPro Barra,2025-12-07,24
+10219,Yasmin Rodrigues Monteiro,Anual Basico,FitPro Pituba,2025-10-26,66
+10250,Bruno Pinto Nascimento,Plus,FitPro Imbui,2025-12-07,24
+10258,Matheus Nascimento Monteiro,Basico,FitPro Imbui,2025-10-27,65
+10263,Larissa Melo Ramos,Plus,FitPro Itaigara,2025-11-15,46
+10272,Cecilia Nascimento Monteiro,Basico,FitPro Itaigara,2025-11-07,54
+10281,Gabriela Moreira Vieira,Anual Basico,FitPro Graca,2025-11-27,34
+10287,Giovana Barbosa Rocha,Universitario,FitPro Feira Centro,2025-11-30,31
+10300,Diego Vieira Monteiro,Black,FitPro Graca,2025-11-17,44
+10312,Vinicius Araujo Lima,Plus,FitPro Pituba,2025-11-05,56
+10323,Nicolas Teixeira Moura,Anual Basico,FitPro Pituba,2025-12-07,24
+10337,Hugo Pinto Rocha,Basico,FitPro Paralela,2025-09-04,118
+10343,Gustavo Almeida Dias,Plus,FitPro Lauro Centro,2025-12-07,24
+10345,Gabriela Gomes Teixeira,Plus,FitPro Lauro Centro,2025-12-03,28
+10347,Caio Ribeiro Freitas,Basico,FitPro Lauro Centro,2025-11-07,54
+10357,William Cardoso Lima,Plus,FitPro Feira Centro,2025-11-25,36
+10367,Isabela Moura Monteiro,Anual Basico,FitPro Pituba,2025-10-29,63
+10380,Larissa Pereira Costa,Basico,FitPro Brotas,,
+10396,Davi Ribeiro Moura,Basico,FitPro Vilas,2025-11-29,32
+10402,Isabela Barbosa Silva,Anual Basico,FitPro Feira Centro,2025-10-03,89
+10406,Giovana Souza Oliveira,Basico,FitPro Barra,2025-11-17,44
+10416,Paulo Ribeiro Vieira,Basico,FitPro Brotas,2025-10-26,66
+10418,Hugo Rocha Monteiro,Plus,FitPro Vilas,2025-11-21,40
+10431,Lucas Nascimento Nascimento,Plus,FitPro Imbui,2025-11-02,59
+10439,Helena Rodrigues Martins,Basico,FitPro Brotas,2025-12-09,22
+10448,Renato Moura Mendes,Basico,FitPro Brotas,2025-11-28,33
+10449,Sofia Rodrigues Barbosa,Anual Basico,FitPro Lauro Centro,2025-12-05,26
+10465,Natalia Oliveira Gomes,Basico,FitPro Pituba,2025-07-22,162
+10466,Gustavo Nascimento Silva,Plus,FitPro Graca,2025-09-21,101
+10479,Thiago Monteiro Cardoso,Plus,FitPro Imbui,2025-12-01,30
+10483,Diego Santos Pinto,Universitario,FitPro Graca,2025-11-01,60
+10485,Helena Melo Silva,Plus,FitPro Graca,2025-11-02,59
+10511,Diego Barbosa Pinto,Black,FitPro Vilas,,
+10522,Helena Vieira Souza,Universitario,FitPro Camacari,2025-12-06,25
+10535,William Nascimento Lima,Black,FitPro Lauro Centro,2025-11-05,56
+10546,Fabio Pinto Freitas,Plus,FitPro Paralela,2025-11-28,33
+10604,Arthur Oliveira Araujo,Anual Basico,FitPro Imbui,2025-12-08,23
+10609,Felipe Melo Ribeiro,Basico,FitPro Vilas,2025-11-05,56
+10623,William Rodrigues Costa,Basico,FitPro Graca,2025-11-18,43
+10635,Fabio Rodrigues Gomes,Black,FitPro Camacari,2025-12-03,28
+10640,Karina Dias Moreira,Basico,FitPro Brotas,2025-11-09,52
+10642,Samuel Moura Lima,Basico,FitPro Lauro Centro,2025-12-05,26
+10647,Natalia Pinto Pinto,Black,FitPro Lauro Centro,2025-12-09,22
+10657,Paulo Melo Barbosa,Anual Basico,FitPro Itaigara,2025-11-18,43
+10671,Juliana Santos Ribeiro,Plus,FitPro Graca,,
+10678,William Cardoso Costa,Black,FitPro Graca,2025-10-04,88
+10707,Tatiane Souza Pereira,Basico,FitPro Vilas,2025-09-11,111
+10709,Matheus Cardoso Pereira,Black,FitPro Imbui,2025-12-09,22
+10722,Eduarda Teixeira Souza,Plus,FitPro Barra,2025-12-06,25
+10728,Natalia Santos Moura,Basico,FitPro Graca,,
+10741,Enzo Cardoso Oliveira,Black,FitPro Lauro Centro,2025-12-07,24
+10784,Davi Ribeiro Monteiro,Anual Basico,FitPro Pituba,2025-11-15,46
+10805,Diego Cardoso Freitas,Basico,FitPro Pituba,2025-11-23,38
+10817,Davi Batista Mendes,Plus,FitPro Brotas,2025-11-09,52
+10831,Matheus Gomes Lima,Plus,FitPro Lauro Centro,2025-11-11,50
+10837,Helena Nascimento Melo,Universitario,FitPro Itaigara,2025-12-07,24
+10838,Thiago Freitas Santos,Basico,FitPro Stiep,2025-10-19,73
+10839,Lucas Araujo Pinto,Black,FitPro Paralela,2025-11-29,32
+10843,Lucas Santos Araujo,Anual Basico,FitPro Barra,2025-11-03,58
+10865,Hugo Moura Dias,Plus,FitPro Barra,2025-12-06,25
+10900,Isabela Carvalho Rodrigues,Anual Basico,FitPro Feira Centro,2025-11-05,56
+10914,Renato Rodrigues Batista,Plus,FitPro Vilas,2025-12-05,26
+10920,Tatiane Rodrigues Moreira,Basico,FitPro Lauro Centro,2025-12-03,28
+10932,Vinicius Souza Nascimento,Universitario,FitPro Imbui,,
+10935,Lucas Mendes Gomes,Universitario,FitPro Itaigara,2025-12-04,27
+10936,Valentina Lima Moura,Basico,FitPro Paralela,2025-12-08,23
+10939,Isabela Rocha Ribeiro,Universitario,FitPro Vilas,2025-10-25,67
+10942,Karina Gomes Moreira,Anual Basico,FitPro Vilas,2025-12-06,25
+10950,Nicolas Melo Monteiro,Plus,FitPro Paralela,2025-12-01,30
+10951,Paulo Ribeiro Martins,Basico,FitPro Lauro Centro,2025-10-25,67
+10954,Samuel Moura Dias,Basico,FitPro Camacari,2025-06-28,186
+10965,Paulo Monteiro Rocha,Black,FitPro Barra,2025-11-16,45
+10966,William Martins Carvalho,Basico,FitPro Brotas,2025-12-06,25
+10980,Tatiane Ramos Vieira,Black,FitPro Camacari,2025-10-28,64
+10982,Matheus Moura Pereira,Anual Basico,FitPro Vilas,2025-11-20,41
+10991,Leonardo Martins Nascimento,Plus,FitPro Feira Centro,2025-11-01,60
+10998,Bruno Araujo Silva,Basico,FitPro Camacari,2025-11-20,41
+11005,Olivia Moreira Lima,Black,FitPro Feira Centro,2025-12-09,22
+11019,Heitor Freitas Freitas,Anual Basico,FitPro Feira Centro,2025-12-06,25
+11021,Leonardo Teixeira Ribeiro,Basico,FitPro Brotas,2025-10-31,61
+11034,Natalia Batista Nascimento,Basico,FitPro Brotas,2025-11-24,37
+11048,Ana Ribeiro Ramos,Basico,FitPro Graca,2025-12-04,27
+11050,William Vieira Teixeira,Plus,FitPro Pituba,2025-10-25,67
+11051,Hugo Gomes Carvalho,Basico,FitPro Camacari,2025-12-04,27
+11055,Olivia Gomes Souza,Basico,FitPro Graca,2025-11-02,59
+11059,Davi Freitas Santos,Basico,FitPro Lauro Centro,2025-12-06,25
+11063,Igor Ramos Silva,Plus,FitPro Paralela,2025-12-09,22
+11073,Olivia Lima Gomes,Plus,FitPro Pituba,2025-10-28,64
+11074,Fabio Barbosa Silva,Anual Basico,FitPro Feira Centro,2025-06-24,190
+11077,Eduarda Ramos Melo,Plus,FitPro Camacari,2025-10-15,77
+11085,Bernardo Araujo Rocha,Basico,FitPro Paralela,2025-12-07,24
+11126,Tatiane Ramos Ribeiro,Basico,FitPro Barra,2025-12-08,23
+11129,Otavio Oliveira Araujo,Anual Basico,FitPro Lauro Centro,2025-12-09,22
+11136,Hugo Ramos Martins,Basico,FitPro Camacari,2025-12-04,27
+11138,Felipe Carvalho Rodrigues,Universitario,FitPro Lauro Centro,2025-11-30,31
+11139,Ana Ribeiro Melo,Basico,FitPro Barra,2025-10-13,79
+11153,Elisa Freitas Moura,Anual Basico,FitPro Lauro Centro,2025-12-03,28
+11154,Juliana Gomes Rodrigues,Basico,FitPro Graca,2025-09-23,99
+11158,Bernardo Araujo Melo,Anual Basico,FitPro Paralela,,
+11160,Igor Santos Moreira,Basico,FitPro Lauro Centro,2025-11-12,49
+11176,Bruno Costa Silva,Universitario,FitPro Graca,2025-12-06,25
+11194,Valentina Rodrigues Vieira,Plus,FitPro Camacari,2025-11-24,37
+11204,Larissa Carvalho Barbosa,Anual Basico,FitPro Lauro Centro,2025-11-16,45
+11205,Bruno Rodrigues Souza,Anual Basico,FitPro Camacari,2025-12-04,27
+11222,Larissa Oliveira Batista,Black,FitPro Imbui,,
+11239,Mariana Freitas Araujo,Basico,FitPro Lauro Centro,2025-12-04,27
+11249,Thiago Rodrigues Melo,Black,FitPro Itaigara,2025-12-06,25
+11254,Natalia Rocha Almeida,Basico,FitPro Graca,2025-12-02,29
+11270,João Ribeiro Almeida,Plus,FitPro Brotas,2025-09-16,106
+11271,Enzo Monteiro Dias,Anual Basico,FitPro Feira Centro,2025-11-28,33
+11310,Lucas Carvalho Dias,Anual Basico,FitPro Graca,2025-11-14,47
+11312,Olivia Ramos Oliveira,Basico,FitPro Paralela,2025-12-07,24
+11314,Davi Pinto Martins,Universitario,FitPro Pituba,2025-12-01,30
+11320,João Martins Teixeira,Plus,FitPro Stiep,2025-12-02,29
+11328,Daniela Monteiro Silva,Basico,FitPro Lauro Centro,2025-09-21,101
+11342,Fernanda Nascimento Rodrigues,Plus,FitPro Pituba,2025-09-14,108
+11351,Vinicius Vieira Silva,Black,FitPro Itaigara,2025-12-07,24
+11354,Natalia Oliveira Almeida,Basico,FitPro Lauro Centro,2025-12-08,23
+11395,Paulo Moreira Carvalho,Basico,FitPro Stiep,2025-11-19,42
+11405,Daniela Batista Souza,Basico,FitPro Graca,2025-12-08,23
+11406,João Santos Monteiro,Basico,FitPro Graca,2025-11-30,31
+11411,Sofia Cardoso Santos,Plus,FitPro Feira Centro,2025-11-07,54
+11420,Natalia Dias Martins,Plus,FitPro Barra,2025-11-17,44
+11430,Cecilia Pinto Ribeiro,Basico,FitPro Camacari,2025-10-03,89
+11441,Felipe Souza Ribeiro,Basico,FitPro Brotas,2025-12-09,22
+11456,Cecilia Costa Mendes,Basico,FitPro Paralela,2025-11-28,33
+11470,Leonardo Rodrigues Pinto,Plus,FitPro Brotas,2025-12-01,30
+11481,Enzo Barbosa Souza,Anual Basico,FitPro Imbui,2025-10-06,86
+11489,William Rodrigues Teixeira,Black,FitPro Stiep,,
+11498,Natalia Nascimento Oliveira,Basico,FitPro Vilas,2025-11-28,33
+11521,Arthur Ramos Costa,Basico,FitPro Stiep,2025-09-15,107
+11545,Thiago Monteiro Silva,Plus,FitPro Paralela,2025-11-01,60
+11552,Karina Melo Mendes,Black,FitPro Brotas,2025-12-05,26
+11556,Beatriz Pinto Batista,Basico,FitPro Feira Centro,2025-12-06,25
+11561,Bernardo Rocha Martins,Plus,FitPro Barra,2025-11-19,42
+11580,Valentina Moreira Nascimento,Anual Basico,FitPro Barra,2025-12-08,23
+11594,Sofia Vieira Monteiro,Basico,FitPro Brotas,2025-11-18,43
+11603,Natalia Freitas Gomes,Basico,FitPro Brotas,2025-12-06,25
+11622,Natalia Moura Gomes,Basico,FitPro Pituba,2025-12-06,25
+11625,Matheus Nascimento Carvalho,Plus,FitPro Paralela,2025-11-07,54
+11640,Ana Monteiro Ramos,Plus,FitPro Pituba,,
+11654,Beatriz Pinto Barbosa,Plus,FitPro Paralela,2025-11-05,56
+11655,Giovana Souza Souza,Basico,FitPro Pituba,2025-12-01,30
+11661,Felipe Moreira Ribeiro,Basico,FitPro Barra,2025-12-05,26
+11665,Rafaela Lima Ramos,Basico,FitPro Barra,2025-12-08,23
+11673,Tatiane Oliveira Rodrigues,Plus,FitPro Paralela,2025-11-28,33
+11684,Renato Rodrigues Martins,Universitario,FitPro Vilas,2025-12-07,24
+11699,Otavio Nascimento Gomes,Plus,FitPro Imbui,2025-11-29,32
+11700,Mariana Rodrigues Pinto,Basico,FitPro Lauro Centro,2025-12-09,22
+11723,Yasmin Carvalho Carvalho,Basico,FitPro Feira Centro,2025-12-09,22
+11725,Gustavo Mendes Rocha,Basico,FitPro Brotas,2025-12-01,30
+11742,Heitor Araujo Rocha,Basico,FitPro Lauro Centro,2025-12-02,29
+11779,Elisa Mendes Rodrigues,Anual Basico,FitPro Feira Centro,2025-11-25,36
+11783,Caio Costa Carvalho,Basico,FitPro Barra,2025-12-05,26
+11798,William Silva Cardoso,Basico,FitPro Feira Centro,2025-12-06,25
+11828,Enzo Carvalho Dias,Plus,FitPro Pituba,2025-12-07,24
+11831,Fernanda Souza Santos,Universitario,FitPro Stiep,2025-08-08,145
+11843,Davi Silva Carvalho,Anual Basico,FitPro Graca,2025-07-24,160
+11870,Paulo Martins Pereira,Plus,FitPro Vilas,2025-12-02,29
+11877,Bernardo Ribeiro Cardoso,Basico,FitPro Paralela,2025-11-06,55
+11879,Daniela Rodrigues Batista,Basico,FitPro Graca,2025-12-07,24
+11882,Tatiane Monteiro Barbosa,Basico,FitPro Camacari,2025-09-28,94
+11886,Renato Melo Moreira,Basico,FitPro Lauro Centro,2025-11-08,53
+11900,Felipe Freitas Batista,Anual Basico,FitPro Feira Centro,2025-11-28,33
+11914,Helena Dias Moreira,Basico,FitPro Lauro Centro,2025-12-09,22
+11935,Fabio Pinto Monteiro,Plus,FitPro Lauro Centro,2025-11-11,50
+11937,Davi Monteiro Ramos,Basico,FitPro Imbui,2025-12-09,22
+11981,Cecilia Moreira Almeida,Anual Basico,FitPro Camacari,2025-09-23,99
+11985,Larissa Teixeira Pereira,Universitario,FitPro Camacari,2025-11-04,57
+11987,Sofia Ramos Batista,Basico,FitPro Brotas,2025-11-11,50

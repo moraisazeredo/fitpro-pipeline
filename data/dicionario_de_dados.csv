@@ -1,0 +1,48 @@
+﻿arquivo,coluna,tipo_lido,descricao
+dim_unidade.csv,id_unidade,BIGINT,Chave da unidade
+dim_unidade.csv,nome_unidade,VARCHAR,Nome da unidade
+dim_unidade.csv,cidade,VARCHAR,Cidade
+dim_unidade.csv,area_m2,BIGINT,Area da unidade em m2
+dim_unidade.csv,capacidade_simultanea,BIGINT,Lotacao maxima simultanea de alunos
+dim_unidade.csv,data_inauguracao,DATE,Data de inauguracao
+dim_unidade.csv,possui_piscina,VARCHAR,S ou N
+dim_plano.csv,id_plano,BIGINT,Chave do plano
+dim_plano.csv,nome_plano,VARCHAR,Nome do plano
+dim_plano.csv,valor_mensal,DOUBLE,Mensalidade de tabela em R$
+dim_plano.csv,fidelidade_meses,BIGINT,Meses de fidelidade (0 = sem fidelidade)
+dim_plano.csv,acesso_todas_unidades,VARCHAR,S se o plano permite treinar em qualquer unidade
+dim_plano.csv,inclui_aulas_coletivas,VARCHAR,S se inclui aulas coletivas
+dim_aluno.csv,id_aluno,BIGINT,Chave do aluno
+dim_aluno.csv,nome_aluno,VARCHAR,Nome do aluno
+dim_aluno.csv,sexo,VARCHAR,Sexo
+dim_aluno.csv,data_nascimento,DATE,Data de nascimento
+dim_aluno.csv,bairro,VARCHAR,Bairro de residencia
+dim_aluno.csv,data_matricula,DATE,Data da matricula
+dim_aluno.csv,id_plano,BIGINT,Chave do plano
+dim_aluno.csv,id_unidade_origem,BIGINT,Unidade onde o aluno se matriculou
+dim_aluno.csv,objetivo,VARCHAR,Objetivo declarado na matricula
+dim_aluno.csv,data_cancelamento,DATE,Data de cancelamento do contrato (vazio se ativo)
+dim_aluno.csv,status,VARCHAR,Situacao atual do aluno
+dim_calendario.csv,data,DATE,Data
+dim_calendario.csv,ano,BIGINT,Ano
+dim_calendario.csv,mes,BIGINT,Mes
+dim_calendario.csv,nome_mes,VARCHAR,Nome abreviado do mes
+dim_calendario.csv,trimestre,BIGINT,Trimestre
+dim_calendario.csv,dia_semana,VARCHAR,Dia da semana
+dim_calendario.csv,fim_de_semana,VARCHAR,S ou N
+dim_calendario.csv,feriado,VARCHAR,S se feriado
+fato_checkins.csv,id_checkin,BIGINT,Chave do check-in
+fato_checkins.csv,id_aluno,BIGINT,Chave do aluno
+fato_checkins.csv,id_unidade,BIGINT,Chave da unidade
+fato_checkins.csv,data,DATE,Data
+fato_checkins.csv,hora_entrada,TIME,Hora de entrada (HH:MM)
+fato_checkins.csv,hora_saida,TIME,"Hora de saida (HH:MM), pode faltar"
+fato_checkins.csv,modalidade,VARCHAR,Modalidade praticada
+fato_pagamentos.csv,id_pagamento,BIGINT,Chave do pagamento
+fato_pagamentos.csv,id_aluno,BIGINT,Chave do aluno
+fato_pagamentos.csv,competencia,VARCHAR,Mes de referencia da mensalidade (AAAA-MM)
+fato_pagamentos.csv,data_vencimento,DATE,Vencimento
+fato_pagamentos.csv,data_pagamento,DATE,Data em que foi pago
+fato_pagamentos.csv,valor,DOUBLE,Valor cobrado/pago em R$
+fato_pagamentos.csv,status_pagamento,VARCHAR,Situacao do pagamento
+fato_pagamentos.csv,metodo,VARCHAR,Meio de pagamento

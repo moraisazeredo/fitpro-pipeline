@@ -1,0 +1,19 @@
+services:
+  scheduler:
+    volumes:
+      - ../02.data_warehouse/fitpro_dw:/usr/local/airflow/dbt/fitpro_dw
+      - ../data:/usr/local/airflow/include/data:ro
+      - ../sql:/usr/local/airflow/include/sql:ro
+      - ../exports:/usr/local/airflow/include/exports
+
+  dag-processor:
+    volumes:
+      - ../02.data_warehouse/fitpro_dw:/usr/local/airflow/dbt/fitpro_dw
+
+  # `astro dev run ...` (ex.: dags test) executa dentro do api-server: ele precisa dos mesmos volumes
+  api-server:
+    volumes:
+      - ../02.data_warehouse/fitpro_dw:/usr/local/airflow/dbt/fitpro_dw
+      - ../data:/usr/local/airflow/include/data:ro
+      - ../sql:/usr/local/airflow/include/sql:ro
+      - ../exports:/usr/local/airflow/include/exports
