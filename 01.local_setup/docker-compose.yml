@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: fitpro_postgres
+    environment:
+      POSTGRES_USER: ${DBT_USER}
+      POSTGRES_PASSWORD: ${DBT_PASSWORD}
+      POSTGRES_DB: fitpro_dw
+    ports:
+      - "5433:5432" # 5433 no seu PC, 5432 dentro do container
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ../data:/data:ro # CSVs visíveis dentro do container (COPY)
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DBT_USER} -d fitpro_dw"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+volumes:
+  pg_data:
