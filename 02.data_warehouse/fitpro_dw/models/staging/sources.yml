@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+    - name: dim_unidade
+    - name: dim_plano
+    - name: dim_aluno
+    - name: dim_calendario
+    - name: fato_checkins
+    - name: fato_pagamentos
