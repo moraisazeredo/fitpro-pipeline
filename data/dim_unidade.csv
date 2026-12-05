@@ -1,0 +1,13 @@
+id_unidade,nome_unidade,cidade,area_m2,capacidade_simultanea,data_inauguracao,possui_piscina
+1,FitPro Pituba,Salvador,897,145,2021-03-23,N
+2,FitPro Barra,Salvador,1154,203,2019-12-26,N
+3,FitPro Itaigara,Salvador,1283,177,2023-08-24,S
+4,FitPro Imbui,Salvador,1309,264,2018-04-25,N
+5,FitPro Stiep,Salvador,1007,285,2019-01-10,N
+6,FitPro Brotas,Salvador,1905,126,2020-04-17,N
+7,FitPro Graca,Salvador,979,283,2019-04-15,S
+8,FitPro Paralela,Salvador,1699,281,2019-08-13,N
+9,FitPro Lauro Centro,Lauro de Freitas,791,268,2021-05-15,S
+10,FitPro Vilas,Lauro de Freitas,1080,149,2016-06-12,N
+11,FitPro Camacari,Camacari,1111,138,2016-04-20,S
+12,FitPro Feira Centro,Feira de Santana,1304,251,2019-04-02,N

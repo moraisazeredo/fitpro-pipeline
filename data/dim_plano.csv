@@ -1,0 +1,6 @@
+id_plano,nome_plano,valor_mensal,fidelidade_meses,acesso_todas_unidades,inclui_aulas_coletivas
+1,Basico,99.9,0,N,N
+2,Plus,139.9,0,S,S
+3,Black,199.9,0,S,S
+4,Anual Basico,84.9,12,N,N
+5,Universitario,79.9,6,N,S

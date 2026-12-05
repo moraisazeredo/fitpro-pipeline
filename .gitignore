@@ -1,0 +1,11 @@
+# Python / uv
+.venv/
+__pycache__/
+# segredos: NUNCA versionar
+.env
+# dbt
+02.data_warehouse/fitpro_dw/target/
+02.data_warehouse/fitpro_dw/dbt_packages/
+02.data_warehouse/fitpro_dw/logs/
+# Astro
+03.airflow/airflow_settings.yaml
